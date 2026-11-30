@@ -69,4 +69,23 @@ Also repeat the original fault-exposure check: was Drone1 executing owned moving
 
 ## Local validation
 
-Eleven focused tests pass, including two-drone/four-task and four-drone/four-task mock integrations. Additional replay checks using the actual V2 twelve-visit fixture complete the control (4/4 at 89.4 simulated seconds) but leave the fixed-time failure incomplete (3/4 at 239.8 simulated seconds). Both retain guarded dispatch and zero duplicate task completions. These checks confirm the new reporting path, not a fix for the blocked takeover or pinned-model latency.
+Fourteen focused tests pass, including two-drone/four-task and four-drone/four-task mock integrations. Additional replay checks using the actual V2 twelve-visit fixture complete the control (4/4 at 89.4 simulated seconds) but leave the fixed-time failure incomplete (3/4 at 239.8 simulated seconds). Both retain guarded dispatch and zero duplicate task completions. These checks confirm the new reporting path, not a fix for the blocked takeover or pinned-model latency.
+
+## Fix for `task_route_already_traversed`
+
+The first pinned explicit-completion attempt reported this unhandled error in both its control and failure runs. This is a software defect in the new variant, not evidence of poor model reasoning. Preserve those attempts as technical failures.
+
+A local regression reproduces the failure: traverse a route, leave its explicit report pending until its lease expires, reannounce it, then compute a bid before calling the executor again. The previous implementation had set the shared resumable checkpoint to the full route length while still leaving the task incomplete. Cost calculation received an empty remaining route and raised `task_route_already_traversed`. Immediate-report replay fixtures had missed the delayed-report/lease-expiry path.
+
+The fix keeps the resumable checkpoint at the final uncommitted visit until the report succeeds. Verified full traversal is retained separately in `completion_evidence`. Only `report_task_complete` commits the terminal checkpoint and task completion. A replacement re-observes the final visit without repeating the whole sweep; an expired epoch still cannot report completion. The prompt no longer offers `compute_task_cost` for the verified swept task awaiting its report. No exception is suppressed, lease enlarged, or safety bound changed.
+
+Regression coverage now includes delayed reporting through expiry/reannouncement and the actual composed V2 protocol's deadline bidding/context construction. A fresh pinned attempt is required after installing this correction:
+
+```bash
+python -u scripts/run_phase14_experiments.py \
+  --batch configs/phase18/d_explicit_completion_precheck.json \
+  --output-dir results/phase17/d_explicit_completion_pinned_run2 \
+  --evaluate
+```
+
+The earlier `run1` evidence should remain unchanged. An evaluator reporting zero evidence issues does not override the manifest's runtime-error status; those runs are not technically valid completed experiment replications.

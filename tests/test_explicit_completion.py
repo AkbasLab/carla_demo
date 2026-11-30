@@ -75,6 +75,46 @@ class CompletionTests(unittest.TestCase):
         self.assertEqual(result['status'],'completion_reported')
         self.assertEqual(sum(x['version']==2 for x in self.a.executor.arrivals),1)
 
+    def test_expired_unreported_sweep_can_be_costed_before_execution(self):
+        self.traverse()
+        self.task.lease_expires_at=self.now
+        self.a.announce(self.task,self.now,2)
+        # Protocol/bid calculation runs before executable_task() in a tick.
+        result=self.a._cost(self.task,self.now)
+        self.assertIn('route_feasible',result)
+        self.assertEqual(self.a.checkpoints[self.task.task_id],len(self.a.routes[self.task.task_id])-1)
+        self.assertNotIn('report_task_complete',self.a.context(self.now)['available_tools'])
+
+    def test_v2_protocol_can_rebid_after_completion_report_lease_expires(self):
+        from agentic_uav.experiments.architectures import ComparisonAgent
+        from agentic_uav.experiments.pilot_resilience_v2 import agent_class as v2_class
+        from agentic_uav.comm.degraded import ObservedEndpoint
+        c=configuration(dict(architecture='D',resilience=dict(enabled=True),pilot_resilience_v2=dict(enabled=True)))
+        settings={**c,**c['ablations'],'horizon_s':1000}
+        old=self.a;v=self.m['vehicles'][old.agent_id]
+        self.a=agent_class(v2_class(ComparisonAgent))(old.agent_id,old.peers,
+            ObservedEndpoint(self.bus.endpoint(old.agent_id),old.agent_id,lambda:self.clock[0]),
+            self.tasks,v['start_position'],role=v['role'],routes=self.routes,home=v['home'],
+            relay_point=self.m['relay_point'],guardian=self.guardian,output_dir=self.tmp.name,
+            provider=ReplayProvider(),mission=self.m['mission'],lease_s=45,bid_window=2,
+            architecture='D',settings=settings,initial_roles={k:v['role'] for k,v in self.m['vehicles'].items()})
+        self.a.peer_beliefs=old.peer_beliefs
+        self.task=self.a.tasks['SEARCH_SECTOR_A'];self.task.status=TaskStatus.ASSIGNED
+        self.task.assigned_agent=self.a.agent_id;self.task.version=1;self.task.lease_expires_at=1000
+        self.a.claim_time[self.task.task_id]=0;self.a.acks[self.task.task_id]=set(self.a.peers)
+        self.traverse();self.task.lease_expires_at=self.now
+        self.a.announce(self.task,self.now,2)
+        self.a._deadline_bids(self.now)
+        self.a.context(self.now)
+        self.assertEqual(self.a.checkpoints[self.task.task_id],len(self.a.routes[self.task.task_id])-1)
+        self.assertEqual(self.task.status,TaskStatus.BIDDING)
+        self.assertFalse(self.a.completion_reports)
+
+    def test_pending_report_does_not_offer_cost_for_finished_sweep(self):
+        self.traverse();c=self.a.context(self.now)
+        costs=c['tool_candidates'].get('compute_task_cost',[])
+        self.assertNotIn(self.task.task_id,[p['task_id'] for p in costs])
+
     def test_fallback_reporting_is_separately_attributed(self):
         self.traverse();self.a._fallback(self.now,self.gate,'inference_timeout')
         reports=[e for e in self.a.events_policy if e['event']=='completion_report_applied']

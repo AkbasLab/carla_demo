@@ -42,7 +42,8 @@ def agent_class(base):
             previous=max(0,len(route)-1)
             ok=super().report_execution(task_id,version,now,previous/len(route),completed_waypoints=previous)
             if ok:
-                self.checkpoints[task_id]=completed_waypoints
+                # Keep the resumable checkpoint nonterminal until the explicit
+                # report commits completion. The full proof is stored separately.
                 self.completion_evidence[(task_id,version)]=dict(observed_at=now,
                     completed_waypoints=len(route),route=copy.deepcopy(route))
                 self.record('completion_report_ready',now,task_id=task_id,version=version,
@@ -69,6 +70,9 @@ def agent_class(base):
         def _tool_candidates(self,now):
             candidates=super()._tool_candidates(now);task,_=self._pending_completion(now)
             if task is not None:
+                costs=[p for p in candidates.get('compute_task_cost',[]) if p['task_id']!=task.task_id]
+                if costs:candidates['compute_task_cost']=costs
+                else:candidates.pop('compute_task_cost',None)
                 candidates['report_task_complete']=[dict(task_id=task.task_id,task_version=task.version)]
             return candidates
 
@@ -103,7 +107,7 @@ def agent_class(base):
                 return dict(status='completion_already_reported',task_id=key[0],version=key[1])
             self._task(p,now,owned=True)
             # The route proof was captured from the executor, never from model parameters.
-            if self.checkpoints.get(key[0],0)!=proof['completed_waypoints']:
+            if self.checkpoints.get(key[0],0)!=proof['completed_waypoints']-1:
                 raise PolicyError('completion_checkpoint_mismatch')
             if not super().report_execution(*key,now,1.,complete=True,completed_waypoints=proof['completed_waypoints']):
                 raise PolicyError('completion_epoch_not_owned')
