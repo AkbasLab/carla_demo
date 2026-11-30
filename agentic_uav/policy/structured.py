@@ -64,7 +64,17 @@ def decision_schema(context=None):
         if not isinstance(offered,dict) or not offered or any(tool not in TOOLS for tool in offered):raise PolicyError('invalid_context_tools')
         base['properties']['selected_tool']['enum']=list(offered)
     branches=[]
-    for tool,params in TOOLS.items():
+    tool_order=list(TOOLS)
+    completion=context.get('completion_reporting',{}) if context else {}
+    if (completion.get('mode')=='explicit_verified' and completion.get('pending') and
+            offered is not None and 'report_task_complete' in offered):
+        # The preferred protocol action must not sit behind HOLD in grammar
+        # branch ordering. Keep alternatives and full validation intact.
+        tool_order.remove('report_task_complete');tool_order.insert(0,'report_task_complete')
+        base['properties']['selected_tool']['enum']=['report_task_complete']+[
+            tool for tool in offered if tool!='report_task_complete']
+    for tool in tool_order:
+        params=TOOLS[tool]
         if offered is not None and tool not in offered:continue
         branch=copy.deepcopy(base)
         branch['properties']['selected_tool']={'const':tool}

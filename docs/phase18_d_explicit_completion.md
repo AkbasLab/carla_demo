@@ -21,7 +21,7 @@ The usual assessment, outgoing_messages and confidence fields are still required
 3. The prompt exposes `completion_reporting.pending`, offers `report_task_complete` and includes its example. `start_search` is no longer offered for that swept task. Direct attempts to restart it are rejected.
 4. The tool checks the saved route evidence, route identity, task epoch, ownership, unexpired lease and checkpoint. Only then does the existing protocol mark the task complete, send TASK_COMPLETE and publish its completion fact. Repeating a successful report is idempotent.
 5. Completion frees capacity for bids on other eligible tasks. A target report is never interpreted as sector completion.
-6. If inference fails while verified completion is awaiting reporting, deterministic fallback can submit the same validated report. The event records `source: deterministic_fallback` and does not grant LLM decision credit. Waiting for inference does not continually renew the lease.
+6. If inference fails while verified completion is awaiting reporting, deterministic fallback can submit the same validated report. Reporting also has a deadline of at most one inference-timeout interval after the verified final arrival, including model admission wait, and always before the current lease expires. The event records `source: deterministic_fallback` and does not grant LLM decision credit. Waiting for inference does not continually renew the lease.
 
 A complete route can therefore remain unreported until a valid decision or fallback occurs. Requests delayed beyond the lease cannot report an old epoch. A reassigned epoch re-observes the final visit instead of inheriting reporting authority or replaying the whole sweep. This extra decision can increase mission latency; compare it fairly with baseline rather than assuming more tools improve speed.
 
@@ -69,7 +69,7 @@ Also repeat the original fault-exposure check: was Drone1 executing owned moving
 
 ## Local validation
 
-Fourteen focused tests pass, including two-drone/four-task and four-drone/four-task mock integrations. Additional replay checks using the actual V2 twelve-visit fixture complete the control (4/4 at 89.4 simulated seconds) but leave the fixed-time failure incomplete (3/4 at 239.8 simulated seconds). Both retain guarded dispatch and zero duplicate task completions. These checks confirm the new reporting path, not a fix for the blocked takeover or pinned-model latency.
+Twenty focused tests pass, including two-drone/four-task and four-drone/four-task mock integrations. Additional replay checks using the actual V2 twelve-visit fixture complete the control (4/4 at 89.4 simulated seconds) but leave the fixed-time failure incomplete (3/4 at 239.8 simulated seconds). Both retain guarded dispatch and zero duplicate task completions. These checks confirm the new reporting path, not a fix for the blocked takeover or pinned-model latency.
 
 ## Fix for `task_route_already_traversed`
 
@@ -89,3 +89,38 @@ python -u scripts/run_phase14_experiments.py \
 ```
 
 The earlier `run1` evidence should remain unchanged. An evaluator reporting zero evidence issues does not override the manifest's runtime-error status; those runs are not technically valid completed experiment replications.
+
+## Pinned run2 diagnosis and bounded reporting update
+
+Inspected uploaded commit `876ecc7` and `results/phase17/d_explicit_completion_pinned_run2`. Both runs finished without an unhandled error, but recorded zero task completions and zero completion reports. This was not primarily a route-traversal failure:
+
+| Case | Distinct required waypoint visits | Verified sweeps | Applied completion reports | Mission complete |
+|---|---:|---|---:|---|
+| Control | 48/48 | A, B, C, D | 0 | No |
+| Fixed-time failure | 36/48 | B, C, D | 0 | No |
+
+The control records `completion_report_ready` for A at 102.0 s, B at 117.8 s, C at 134.4 s and D at 153.2 s. The recorded model choices afterward are other-task `compute_task_cost` or `hold`, not `report_task_complete`. The pending-report prompt still offered those unrelated costs. Completion leases subsequently expired, causing new auctions; Drone1 re-observed its final visit in a new epoch at 223.2 s rather than committing the original report. Immediate-report replay success had not covered this valid-but-unproductive policy behavior.
+
+Across both runs, 23 stored responses took approximately 14.2–20.2 s; the summaries record no inference-timeout policy errors. Increasing the inference timeout alone does not address the observed deferral. Shared single-slot admission also adds wait time, so a reporting budget must include queueing, not just request latency.
+
+The failure run **does demonstrate interrupted owned motion** in this seed: Drone1's 39.8 s sample has speed 1 m/s, an owned Sector A task and an active MOVE. It stops around `[3.6, 0, -3]`, before its first required arrival. Its original lease expires around 111.6 s. Survivors finish their own sweeps at 116.8, 135.0 and 153.6 s, but unreported completion keeps them occupied and delays productive takeover. This improvement in exposure is a single-run observation, not a fixed-time calibration across seeds.
+
+The following updates are restricted to the explicit-completion variant:
+
+- While verified completion is pending, offer only `report_task_complete`, a short `hold`, and `request_help`. Costing other sectors, releasing completed work and initiating new motion are not applicable actions for this phase.
+- Put `report_task_complete` first in the pending-phase decision schema's branches and tool enumeration. Retain valid deferral alternatives and the normal validator; do not rewrite a model response into the preferred tool.
+- Add a reporting deadline derived from the existing inference budget and current lease, with a lease-expiry margin. The execution loop checks it even while an inference request is waiting or running. Waiting does not extend the lease.
+- If that deadline is reached, use the same verified completion-report fallback, with a separate `completion_report_deadline_reached` event and `deterministic_fallback` attribution. No model-decision credit is granted. A model response arriving after fallback is superseded rather than completing the task twice.
+
+This is a declared deterministic liveness guard, not evidence that the model has learned to report. Inspect `completion_reports_by_source` in every new result. No motion constraints, peer occupancy, fault time, mission horizon, battery reserve or primary metric definition have changed. Safe takeover of Sector A still requires guarded execution; these changes do not guarantee it will finish within 240 s.
+
+Regression coverage includes a model fixture that repeatedly selects HOLD after every sweep, lease-constrained deadlines, late reports after fallback, phase-specific offered tools/schema, expiry/reannouncement, and multi-task allocation. The broader regression run passed 341 tests; the final focused completion suite passed 20 tests. These are offline software checks, not new pinned-model outcomes. The saved run2 evidence remains unchanged. After installing the new source, use another fresh folder:
+
+```bash
+python -u scripts/run_phase14_experiments.py \
+  --batch configs/phase18/d_explicit_completion_precheck.json \
+  --output-dir results/phase17/d_explicit_completion_pinned_run3 \
+  --evaluate
+```
+
+Check that `completion_report_ready` now leads to either an applied model report or a separately attributed deadline fallback before the lease expires. First establish control completion; then inspect failed-task acceptance and new waypoint arrivals in the failure run. Do not expand the calibration matrix based solely on replay tests.

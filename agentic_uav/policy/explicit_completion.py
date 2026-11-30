@@ -44,10 +44,13 @@ def agent_class(base):
             if ok:
                 # Keep the resumable checkpoint nonterminal until the explicit
                 # report commits completion. The full proof is stored separately.
+                margin=min(self.lease_s/2,max(1.,2*getattr(self,'settings',{}).get('dt',.1)))
+                deadline=min(now+self.inference_timeout,self.tasks[task_id].lease_expires_at-margin)
                 self.completion_evidence[(task_id,version)]=dict(observed_at=now,
-                    completed_waypoints=len(route),route=copy.deepcopy(route))
+                    completed_waypoints=len(route),route=copy.deepcopy(route),
+                    report_deadline_s=deadline)
                 self.record('completion_report_ready',now,task_id=task_id,version=version,
-                    evidence_source='observed_waypoint_arrivals')
+                    evidence_source='observed_waypoint_arrivals',report_deadline_s=deadline,report_budget_s=deadline-now)
             return ok
 
         def executable_task(self,now):
@@ -68,13 +71,14 @@ def agent_class(base):
             return self._pending_completion(now)[0] is not None or super().needs_decision(now)
 
         def _tool_candidates(self,now):
-            candidates=super()._tool_candidates(now);task,_=self._pending_completion(now)
+            task,_=self._pending_completion(now)
             if task is not None:
-                costs=[p for p in candidates.get('compute_task_cost',[]) if p['task_id']!=task.task_id]
-                if costs:candidates['compute_task_cost']=costs
-                else:candidates.pop('compute_task_cost',None)
-                candidates['report_task_complete']=[dict(task_id=task.task_id,task_version=task.version)]
-            return candidates
+                # This task's sweep is finished, but still occupies capacity.
+                # Costing other sectors or releasing it creates avoidable churn.
+                return dict(report_task_complete=[dict(task_id=task.task_id,task_version=task.version)],
+                    hold=[dict(duration_s=min(1.,self.max_hold_seconds))],
+                    request_help=[dict(reason_code='COMPLETION_REPORT_BLOCKED')])
+            return super()._tool_candidates(now)
 
         def _example(self,now,candidates):
             if 'report_task_complete' in candidates:
@@ -85,8 +89,9 @@ def agent_class(base):
             context=super().context(now);task,proof=self._pending_completion(now)
             context['completion_reporting']=dict(mode='explicit_verified',
                 pending=dict(task_id=task.task_id,task_version=task.version,
-                    completed_waypoints=proof['completed_waypoints'],observed_at=proof['observed_at']) if task else None,
-                instruction='After a verified sweep, call report_task_complete. Do not restart the sweep or use report_target. Then bid on eligible open tasks.')
+                    completed_waypoints=proof['completed_waypoints'],observed_at=proof['observed_at'],
+                    report_deadline_s=proof['report_deadline_s']) if task else None,
+                instruction='The sweep is already verified complete. Call report_task_complete now to free task capacity. This sends a protocol report, not a flight command. Do not cost other tasks, wait for bids, restart the sweep, or use report_target. Then bid on eligible open tasks. A bounded deterministic fallback will report if the reporting deadline is missed.')
             return context
 
         def apply(self,decision,now,gate):
@@ -116,9 +121,14 @@ def agent_class(base):
             return dict(status='completion_reported',task_id=key[0],version=key[1])
 
         def execution_tick(self,now,gate):
-            task,_=self._pending_completion(now)
+            task,proof=self._pending_completion(now)
             if task is not None:
                 self._stop_motion(gate)
+                if now>=proof['report_deadline_s']:
+                    self.record('completion_report_deadline_reached',now,task_id=task.task_id,
+                        version=task.version,waiting_s=now-proof['observed_at'],
+                        deadline_s=proof['report_deadline_s'])
+                    self._fallback(now,gate,'completion_report_deadline')
                 return
             return super().execution_tick(now,gate)
 

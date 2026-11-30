@@ -117,7 +117,7 @@ def run_comparison(values,provider=None):
         endpoints={aid:RetryingEndpoint(ep,lambda:clock[0],c['resilience']) for aid,ep in endpoints.items()}
     guardian=ReachablePeerGuardian(guard_config,c['resilience'],c['dt']) if c['resilience']['enabled'] else RuntimeGuardian(guard_config);gate=GuardedExecutor(guardian,backend.execute,backend.cancel)
     settings=dict(persistent_memory=c['ablations']['persistent_memory'],dynamic_roles=c['ablations']['dynamic_roles'],task_leases=c['ablations']['task_leases'],
-        beacon_interval_s=c['beacon_interval_s'],command_timeout_s=c['command_timeout_s'],state_timeout_s=c['state_timeout_s'],
+        dt=c['dt'],beacon_interval_s=c['beacon_interval_s'],command_timeout_s=c['command_timeout_s'],state_timeout_s=c['state_timeout_s'],
         resilience=c['resilience'],pilot_resilience_v2=c['pilot_resilience_v2'],horizon_s=horizon,lease_seconds=c['lease_seconds'],bid_window=c['bid_window'],minimum_battery_percent=guard_config.min_battery_reserve_percent)
     lease=c['lease_seconds']  # Ablation changes expiry, never heartbeat eligibility or packet TTL.
     initial_roles={a:v['role'] for a,v in m['vehicles'].items()};agents=[]

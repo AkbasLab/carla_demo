@@ -115,6 +115,52 @@ class CompletionTests(unittest.TestCase):
         costs=c['tool_candidates'].get('compute_task_cost',[])
         self.assertNotIn(self.task.task_id,[p['task_id'] for p in costs])
 
+    def test_completion_phase_only_offers_reporting_and_bounded_deferral(self):
+        self.traverse();c=self.a.context(self.now)
+        self.assertEqual(set(c['available_tools']),{'report_task_complete','hold','request_help'})
+        schema=decision_schema(c)
+        self.assertEqual(schema['oneOf'][0]['properties']['selected_tool']['const'],'report_task_complete')
+        self.assertEqual(schema['properties']['selected_tool']['enum'][0],'report_task_complete')
+
+    def test_report_deadline_falls_back_once_without_model_credit_or_lease_extension(self):
+        self.traverse();original_lease=self.task.lease_expires_at
+        proof=self.a.completion_evidence[(self.task.task_id,1)]
+        self.assertLess(proof['report_deadline_s'],original_lease)
+        self.now=proof['report_deadline_s']-.01;self.fresh()
+        self.a.execution_tick(self.now,self.gate)
+        self.assertEqual(self.task.status,TaskStatus.ASSIGNED)
+        self.assertEqual(self.task.lease_expires_at,original_lease)
+        self.now=proof['report_deadline_s'];self.fresh()
+        self.a.execution_tick(self.now,self.gate);self.a.execution_tick(self.now,self.gate)
+        self.assertEqual(self.task.status,TaskStatus.COMPLETE)
+        self.assertEqual(self.a.fallback_count,1);self.assertEqual(self.a.model_decisions,0)
+        self.assertEqual(sum(e['event']=='work_completed' for e in self.a.events),1)
+        report=next(e for e in self.a.events_policy if e['event']=='completion_report_applied')
+        self.assertEqual(report['source'],'deterministic_fallback')
+
+    def test_reporting_deadline_precedes_lease_when_inference_budget_is_long(self):
+        self.a.inference_timeout=1000;self.traverse()
+        proof=self.a.completion_evidence[(self.task.task_id,1)]
+        self.assertLess(proof['report_deadline_s'],self.task.lease_expires_at)
+        self.now=proof['report_deadline_s'];self.fresh();self.a.execution_tick(self.now,self.gate)
+        self.assertEqual(self.task.status,TaskStatus.COMPLETE)
+
+    def test_response_arriving_after_reporting_fallback_cannot_double_complete(self):
+        self.traverse();self.a.request(self.now)
+        self.assertIsNotNone(self.a.pending)
+        proof=self.a.completion_evidence[(self.task.task_id,1)]
+        self.now=proof['report_deadline_s'];self.fresh()
+        self.a.execution_tick(self.now,self.gate);self.a.poll(self.now,self.gate)
+        self.assertEqual(sum(e['event']=='work_completed' for e in self.a.events),1)
+        self.assertEqual(self.a.model_decisions,0)
+        self.assertTrue(any(e['event']=='decision_superseded' for e in self.a.events_policy))
+
+    def test_expired_report_is_not_committed_by_deadline_fallback(self):
+        self.traverse();self.now=self.task.lease_expires_at;self.fresh()
+        self.a.execution_tick(self.now,self.gate)
+        self.assertFalse(self.a.completion_reports)
+        self.assertNotEqual(self.task.status,TaskStatus.COMPLETE)
+
     def test_fallback_reporting_is_separately_attributed(self):
         self.traverse();self.a._fallback(self.now,self.gate,'inference_timeout')
         reports=[e for e in self.a.events_policy if e['event']=='completion_report_applied']
@@ -165,3 +211,17 @@ class ConfigurationTests(unittest.TestCase):
                 Drone2=['SEARCH_SECTOR_C','SEARCH_SECTOR_D']),output_dir=str(Path(root)/'run'),ticks=3000))
             self.assertTrue(s['mission_complete']);self.assertEqual(s['duplicate_task_completions'],0)
             self.assertTrue(s['all_dispatched_actions_guarded']);self.assertEqual(len(s['completed_task_ids']),4)
+
+    def test_model_holding_after_each_sweep_cannot_block_reporting_indefinitely(self):
+        class Deferring(ReplayProvider):
+            def generate(self,prompt):
+                c=json.loads(prompt)
+                if c.get('completion_reporting',{}).get('pending'):
+                    return json.dumps(decision_example('hold',dict(duration_s=1.)))
+                return super().generate(prompt)
+        with tempfile.TemporaryDirectory() as out:
+            s=run_comparison(dict(architecture='D',d_toolset='explicit_completion',clock_mode='simulated',
+                output_dir=out,ticks=3000,progress_timeout=100),provider=Deferring())
+            self.assertTrue(s['mission_complete']);self.assertEqual(s['duplicate_task_completions'],0)
+            self.assertEqual(s['completion_reports_by_source'],{'deterministic_fallback':4})
+            self.assertFalse(s['llm_inference']);self.assertTrue(s['all_dispatched_actions_guarded'])
