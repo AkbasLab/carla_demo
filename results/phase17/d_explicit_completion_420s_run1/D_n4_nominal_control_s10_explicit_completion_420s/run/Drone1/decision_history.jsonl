@@ -1,0 +1,52 @@
+{"time_s": 1.0431976988911629e-05, "agent_id": "Drone1", "event": "v2_policy_waiting_for_safe_context", "reasons": ["missing_peer_beliefs"]}
+{"time_s": 0.2002086869906634, "agent_id": "Drone1", "event": "deadline_bid_submitted", "task_id": "SEARCH_SECTOR_A", "version": 1, "deadline": 6.000010431976989, "remaining_s": 5.7998017449863255, "estimated_admission_s": 90.0, "estimated_inference_s": 30.0, "source": "deterministic_deadline_guard"}
+{"time_s": 6.000260878005065, "agent_id": "Drone1", "event": "coordination_membership_observed", "eligible_peers": ["Drone2", "Drone3", "Drone4"], "timeout_s": 3.0, "physical_peers_retained": ["Drone2", "Drone3", "Drone4"], "assumption": "local_timeout_not_partition_consensus"}
+{"time_s": 12.400252683961298, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:74"}
+{"time_s": 13.400251295999624, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:81"}
+{"time_s": 14.600252281990834, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:89"}
+{"time_s": 15.80024621996563, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:97"}
+{"time_s": 17.00026176701067, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:105"}
+{"time_s": 18.200232203002088, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:53:tx:113"}
+{"time_s": 18.800247545994353, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:120"}
+{"time_s": 20.00023860100191, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:127"}
+{"time_s": 21.000240794965066, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:134"}
+{"time_s": 22.00022900896147, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:142"}
+{"time_s": 23.000210666970816, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:149"}
+{"time_s": 24.200208750960883, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 1, "message_id": "phase8:Drone3:83:tx:157"}
+{"time_s": 25.20029017201159, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:164"}
+{"time_s": 26.400228932965547, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:171"}
+{"time_s": 27.60025824198965, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:178"}
+{"time_s": 28.600205230992287, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:185"}
+{"time_s": 29.600243793975096, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:191"}
+{"time_s": 30.80023875896586, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 1, "message_id": "phase8:Drone4:111:tx:198"}
+{"time_s": 51.60027410899056, "agent_id": "Drone1", "event": "approach_revalidated", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 0, "target": [6, 0, -3], "reasons": ["bounded_motion_segment"], "outcome": "APPROVE_WITH_MODIFICATION"}
+{"time_s": 51.60027410899056, "agent_id": "Drone1", "event": "search_authorized", "task_id": "SEARCH_SECTOR_A", "version": 1, "source": "llm", "tool": "start_search", "request_id": "Drone1:1", "authorized_at": 51.60027410899056, "start_position": [0, 0, -3]}
+{"time_s": 51.60027410899056, "agent_id": "Drone1", "event": "policy_decision_applied", "request_id": "Drone1:1", "decision": {"situation_assessment": {"mission_progress": "partial", "communication_status": "nominal", "current_risk": "low"}, "selected_tool": "start_search", "parameters": {"task_id": "SEARCH_SECTOR_A", "task_version": 1}, "outgoing_messages": [], "confidence": 0.8}, "tool_result": {"status": "search_authorized", "task_id": "SEARCH_SECTOR_A", "version": 1}, "source": "llm", "flight_phase": "AIRBORNE"}
+{"time_s": 58.40018761501415, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 0, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 64.80024891800713, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 1, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 68.4002828039811, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 2, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 74.80025749700144, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 3, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 78.20020965399453, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 4, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 85.40024482697481, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 5, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 88.80025218101218, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 6, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 95.60021073097596, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 7, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 99.20023814996239, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 8, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 99.80022989801364, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:431"}
+{"time_s": 101.00024903198937, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:437"}
+{"time_s": 102.20021437399555, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:444"}
+{"time_s": 103.20023127197055, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:450"}
+{"time_s": 104.4002027019742, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:457"}
+{"time_s": 105.60023484699195, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_C", "version": 2, "message_id": "phase8:Drone3:364:tx:464"}
+{"time_s": 106.0002437820076, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 9, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 106.6002465870115, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:478"}
+{"time_s": 107.60024702199735, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:484"}
+{"time_s": 108.80023056996288, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:492"}
+{"time_s": 109.40024580596946, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 10, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 110.00022956496105, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:499"}
+{"time_s": 111.2002360500046, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:506"}
+{"time_s": 112.40025138296187, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_D", "version": 2, "message_id": "phase8:Drone4:394:tx:512"}
+{"time_s": 116.00025043898495, "agent_id": "Drone1", "event": "completion_report_ready", "task_id": "SEARCH_SECTOR_A", "version": 1, "evidence_source": "observed_waypoint_arrivals", "report_deadline_s": 146.00025043898495, "report_budget_s": 30.0}
+{"time_s": 116.00025043898495, "agent_id": "Drone1", "event": "policy_progress_observed", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 11, "source": "llm", "request_id": "Drone1:1"}
+{"time_s": 146.2002413829905, "agent_id": "Drone1", "event": "completion_report_deadline_reached", "task_id": "SEARCH_SECTOR_A", "version": 1, "waiting_s": 30.19999094400555, "deadline_s": 146.00025043898495}
+{"time_s": 146.2002413829905, "agent_id": "Drone1", "event": "completion_report_applied", "task_id": "SEARCH_SECTOR_A", "version": 1, "source": "deterministic_fallback"}
+{"time_s": 146.2002413829905, "agent_id": "Drone1", "event": "deterministic_fallback", "reason_code": "completion_report_deadline"}

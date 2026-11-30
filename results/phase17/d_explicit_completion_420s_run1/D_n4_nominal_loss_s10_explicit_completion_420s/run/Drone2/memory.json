@@ -1,0 +1,58 @@
+{
+  "agent_id": "Drone2",
+  "memory": [
+    {
+      "time_s": 36.400256357039325,
+      "selected_tool": "deterministic_fallback",
+      "result": {
+        "status": "deterministic_fallback",
+        "reason_code": "inference_timeout"
+      }
+    },
+    {
+      "time_s": 126.4001940379967,
+      "selected_tool": "report_task_complete",
+      "parameters": {
+        "task_id": "SEARCH_SECTOR_B",
+        "task_version": 1
+      },
+      "result": {
+        "status": "completion_reported",
+        "task_id": "SEARCH_SECTOR_B",
+        "version": 1
+      }
+    },
+    {
+      "time_s": 204.2002427530242,
+      "selected_tool": "start_search",
+      "parameters": {
+        "task_id": "SEARCH_SECTOR_D",
+        "task_version": 2
+      },
+      "result": {
+        "status": "search_authorized",
+        "task_id": "SEARCH_SECTOR_D",
+        "version": 2
+      }
+    },
+    {
+      "time_s": 316.6002520910115,
+      "selected_tool": "hold",
+      "parameters": {
+        "duration_s": 1.6
+      },
+      "result": {
+        "status": "guarded_skill_dispatched",
+        "kind": "HOLD"
+      }
+    },
+    {
+      "time_s": 321.2002523470437,
+      "selected_tool": "deterministic_fallback",
+      "result": {
+        "status": "deterministic_fallback",
+        "reason_code": "completion_report_deadline"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "agent_id": "Drone4",
+  "memory": [
+    {
+      "time_s": 100.20021766301943,
+      "selected_tool": "deterministic_fallback",
+      "result": {
+        "status": "deterministic_fallback",
+        "reason_code": "inference_timeout"
+      }
+    },
+    {
+      "time_s": 153.80019735504175,
+      "selected_tool": "start_search",
+      "parameters": {
+        "task_id": "SEARCH_SECTOR_A",
+        "task_version": 2
+      },
+      "result": {
+        "status": "search_authorized",
+        "task_id": "SEARCH_SECTOR_A",
+        "version": 2
+      }
+    },
+    {
+      "time_s": 293.000246397045,
+      "selected_tool": "report_task_complete",
+      "parameters": {
+        "task_id": "SEARCH_SECTOR_A",
+        "task_version": 2
+      },
+      "result": {
+        "status": "completion_reported",
+        "task_id": "SEARCH_SECTOR_A",
+        "version": 2
+      }
+    }
+  ]
+}
