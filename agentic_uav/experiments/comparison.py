@@ -16,6 +16,7 @@ from agentic_uav.control.runtime_guardian import RuntimeGuardian,GuardedExecutor
 from agentic_uav.control.scenario_manager import ExperimentSchedule
 from agentic_uav.policy.backends import MockFlight
 from agentic_uav.policy.mission import load_mission
+from agentic_uav.policy.explicit_completion import agent_class as completion_agent_class
 from agentic_uav.policy.structured import OllamaProvider,ReplayProvider
 from agentic_uav.policy.evidence import admit_requests,policy_evidence
 from .resilience import settings as resilience_settings, RetryingEndpoint, ReachablePeerGuardian
@@ -23,7 +24,7 @@ from .pilot_resilience_v2 import settings as pilot_v2_settings, OwnVehicleTeleme
 from .architectures import ComparisonAgent,FixedTaskAgent,FleetController,RulePolicy,CONTROLLER,BID_WEIGHTS
 
 DEFAULTS=dict(schema_version=1,architecture='C',backend='mock',mission_config='configs/phase12/mission.example.json',
-    condition='nominal',network={},seed=42,ticks=3000,dt=.1,clock_mode='auto',
+    d_toolset='baseline',condition='nominal',network={},seed=42,ticks=3000,dt=.1,clock_mode='auto',
     lease_seconds=180.,bid_window=30.,decision_interval=.5,inference_timeout=30.,max_context_age=35.,
     inference_parallelism=1,progress_timeout=60.,beacon_interval_s=.5,command_timeout_s=3.,state_timeout_s=2.,
     policy=dict(provider='replay',model=None,model_digest=None,ollama_url='http://localhost:11434'),
@@ -48,6 +49,8 @@ def configuration(values=None):
     if c['schema_version']!=1 or c['architecture'] not in ('A','B','C','D'):raise ValueError('Choose architecture A, B, C or D')
     if c['pilot_resilience_v2']['enabled'] and not c['resilience']['enabled']:
         raise ValueError('Phase 17 V2 requires bounded-horizon resilience')
+    if c['d_toolset'] not in ('baseline','explicit_completion') or (c['d_toolset']!='baseline' and c['architecture']!='D'):
+        raise ValueError('Explicit completion toolset is an opt-in D variant')
     if c['backend']!='mock':raise ValueError('Phase 13 initial comparison supports mock flight only; live comparison is not validated')
     if c['condition'] not in ('nominal','moderate','severe','partitioned'):raise ValueError('Unknown network condition')
     for key in ('dt','lease_seconds','bid_window','decision_interval','inference_timeout','max_context_age','progress_timeout','beacon_interval_s','command_timeout_s','state_timeout_s'):
@@ -121,6 +124,7 @@ def run_comparison(values,provider=None):
     for aid,v in m['vehicles'].items():
         cls=FixedTaskAgent if architecture in ('A','B') else ComparisonAgent
         if c['pilot_resilience_v2']['enabled']:cls=pilot_v2_agent_class(cls)
+        if c['d_toolset']=='explicit_completion':cls=completion_agent_class(cls)
         extra=dict(initial_task_ids=c['initial_assignments'][aid] if architecture=='B' else (),horizon=horizon) if architecture in ('A','B') else {}
         agent=cls(aid,[p for p in ids if p!=aid],endpoints[aid],tasks,v['start_position'],role=v['role'],routes=routes,
             home=v['home'],relay_point=m['relay_point'],guardian=guardian,output_dir=out,provider=provider,mission=m['mission'],
@@ -137,7 +141,7 @@ def run_comparison(values,provider=None):
             actor=next(a for a in agents if a.agent_id==fail)
             scenario.trigger=owned_motion_trigger(actor,gate,c['pilot_resilience_v2'],tuple(actor.position))
     controller=FleetController(endpoints[CONTROLLER],tasks,ids,settings) if architecture=='A' else None
-    shared=dict(mission=m,network=asdict(network_config),scenario=c['scenario'],seed=c['seed'],dt=c['dt'],ticks=c['ticks'],
+    shared=dict(d_toolset=c['d_toolset'],mission=m,network=asdict(network_config),scenario=c['scenario'],seed=c['seed'],dt=c['dt'],ticks=c['ticks'],
         lease_seconds=c['lease_seconds'],bid_window=c['bid_window'],beacon_interval_s=c['beacon_interval_s'],
         command_timeout_s=c['command_timeout_s'],state_timeout_s=c['state_timeout_s'],backend=c['backend'],bid_weights=BID_WEIGHTS,
         decision_interval=c['decision_interval'],inference_timeout=c['inference_timeout'],max_context_age=c['max_context_age'],
@@ -230,10 +234,11 @@ def run_comparison(values,provider=None):
     # Independent LLM execution must not be labelled evidence of coordinated allocation.
     evidence['llm_supported_execution_success']=evidence.pop('cooperative_mission_success')
     summary=dict(mode='phase13_shared_architecture_comparison',architecture=architecture,backend='mock',seed=c['seed'],condition=c['condition'],
-        provider=identity['provider'],llm_inference=actual_llm,mission_complete=complete,time_s=clock[0],error=error,
+        d_toolset=c['d_toolset'],provider=identity['provider'],llm_inference=actual_llm,mission_complete=complete,time_s=clock[0],error=error,
         mission_execution_success=complete and duplicates==0 and coverage and error is None,decentralized_coordination_enabled=architecture in ('C','D'),
         completed_task_ids=sorted({e['task_id'] for e in completion_events}),duplicate_task_completions=duplicates,
         completions_by_agent={a.agent_id:sum(e['agent_id']==a.agent_id for e in completion_events) for a in agents},
+        completion_reports_by_source=dict(Counter(e['source'] for a in agents for e in a.events_policy if e['event']=='completion_report_applied')),
         decisions_by_agent={a.agent_id:a.model_decisions for a in agents},fallbacks_by_agent={a.agent_id:a.fallback_count for a in agents},
         final_roles={a.agent_id:a.role for a in agents if a.agent_id not in scenario.stopped},
         role_changes=sum(e['event']=='role_changed' for a in agents for e in a.events_policy),

@@ -1,0 +1,127 @@
+"""D completion-tool semantics, independently of any model's preferred answer."""
+import json
+import tempfile
+import unittest
+from pathlib import Path
+import test_phase12_agents as fixtures
+from agentic_uav.policy.explicit_completion import agent_class
+from agentic_uav.policy.persistent import PersistentAgent
+from agentic_uav.policy.structured import ReplayProvider,PolicyError,decision_example,validate_decision,decision_schema
+from agentic_uav.coordination.contract_net import TaskStatus
+from agentic_uav.experiments.comparison import configuration,run_comparison
+
+
+class CompletionTests(unittest.TestCase):
+    setUpBase=fixtures.AgentTests.setUp
+
+    def setUp(self):
+        self.setUpBase();old=self.a;v=self.m['vehicles'][old.agent_id]
+        self.a=agent_class(PersistentAgent)(old.agent_id,old.peers,self.bus.endpoint(old.agent_id),self.tasks,v['start_position'],
+            role=v['role'],routes=self.routes,home=v['home'],relay_point=self.m['relay_point'],guardian=self.guardian,
+            output_dir=self.tmp.name,provider=ReplayProvider(),mission=self.m['mission'],lease_s=45,bid_window=2)
+        self.a.peer_beliefs=old.peer_beliefs
+        self.task=self.a.tasks['SEARCH_SECTOR_A'];self.task.status=TaskStatus.ASSIGNED
+        self.task.assigned_agent=self.a.agent_id;self.task.version=1;self.task.lease_expires_at=1000
+        self.a.claim_time[self.task.task_id]=0;self.a.acks[self.task.task_id]=set(self.a.peers)
+        self.now=3;self.fresh()
+
+    def fresh(self):
+        self.a.state_time=self.now;self.clock[0]=self.now
+        for p,b in self.a.peer_beliefs.items():b['observed_at']=self.now;self.a.last_heartbeat[p]=self.now
+
+    def traverse(self):
+        self.a.executor.update(self.a,self.now)
+        for target in self.a.routes[self.task.task_id]:
+            self.now+=1;self.fresh();self.a.position=list(target)
+            self.a.executor.update(self.a,self.now)
+
+    def report(self):
+        return self.a.apply(decision_example('report_task_complete',dict(task_id=self.task.task_id,task_version=1)),self.now,self.gate)
+
+    def test_cannot_report_unobserved_work(self):
+        with self.assertRaisesRegex(PolicyError,'completion_requires_observed_route'):self.report()
+        self.assertNotIn('report_task_complete',self.a.context(self.now)['available_tools'])
+        self.assertEqual(self.task.status,TaskStatus.ASSIGNED)
+
+    def test_verified_sweep_requires_report_and_does_not_restart(self):
+        self.traverse();self.assertEqual(self.task.status,TaskStatus.ASSIGNED)
+        context=self.a.context(self.now)
+        self.assertEqual(context['decision_format']['example']['selected_tool'],'report_task_complete')
+        self.assertIn('report_task_complete',context['available_tools']);self.assertNotIn('start_search',context['available_tools'])
+        validate_decision(json.dumps(context['decision_format']['example']),self.a.peers)
+        decision_schema(context)
+        with self.assertRaisesRegex(PolicyError,'sweep_complete_report_required'):
+            self.a.apply(decision_example('start_search',dict(task_id=self.task.task_id,task_version=1)),self.now,self.gate)
+        self.a.execution_tick(self.now,self.gate);self.assertFalse(self.executed)
+        self.report();self.report()
+        self.assertEqual(self.task.status,TaskStatus.COMPLETE)
+        self.assertEqual(sum(x['event']=='work_completed' for x in self.a.events),1)
+        self.assertNotIn('report_task_complete',self.a.context(self.now)['available_tools'])
+
+    def test_expired_or_changed_epoch_cannot_report(self):
+        self.traverse();self.task.version=2
+        with self.assertRaisesRegex(PolicyError,'stale_task_version'):self.report()
+        self.task.version=1;self.task.lease_expires_at=self.now
+        with self.assertRaisesRegex(PolicyError,'task_not_owned'):self.report()
+
+    def test_completion_cannot_be_injected_by_direct_progress_call(self):
+        with self.assertRaisesRegex(PolicyError,'completion_requires_observed_route'):
+            self.a.report_execution(self.task.task_id,1,self.now,1.,complete=True,completed_waypoints=len(self.a.routes[self.task.task_id]))
+
+    def test_reassigned_epoch_reobserves_final_visit_without_replaying_sweep(self):
+        self.traverse();self.task.version=2
+        self.a.executor.update(self.a,self.now)
+        result=self.a.apply(decision_example('report_task_complete',dict(task_id=self.task.task_id,task_version=2)),self.now,self.gate)
+        self.assertEqual(result['status'],'completion_reported')
+        self.assertEqual(sum(x['version']==2 for x in self.a.executor.arrivals),1)
+
+    def test_fallback_reporting_is_separately_attributed(self):
+        self.traverse();self.a._fallback(self.now,self.gate,'inference_timeout')
+        reports=[e for e in self.a.events_policy if e['event']=='completion_report_applied']
+        self.assertEqual(reports[0]['source'],'deterministic_fallback');self.assertEqual(self.a.model_decisions,0)
+        self.assertEqual(self.a.fallback_count,1)
+
+    def test_repeated_start_preserves_waypoint_index(self):
+        d=decision_example('start_search',dict(task_id=self.task.task_id,task_version=1))
+        self.a.apply(d,self.now,self.gate);self.a.executor.update(self.a,self.now)
+        self.a.position=list(self.a.routes[self.task.task_id][0]);self.a.executor.update(self.a,self.now)
+        before=self.a.executor.index
+        self.a.apply(d,self.now,self.gate)
+        self.assertEqual(self.a.executor.index,before);self.assertEqual(before,1)
+
+    def test_reporting_frees_capacity_for_open_task_bid(self):
+        self.traverse();self.report();other=self.a.tasks['SEARCH_SECTOR_B']
+        other.status=TaskStatus.BIDDING;other.version=2;self.a.auction_end[other.task_id]=self.now+20
+        self.a.bids[other.task_id]={}
+        # This test concerns protocol eligibility, not geometry planning.
+        self.a._cost=lambda task,now:dict(route_feasible=True,battery_sufficient=True)
+        self.assertIn('send_bid',self.a.context(self.now)['available_tools'])
+
+
+class ConfigurationTests(unittest.TestCase):
+    def test_variant_is_opt_in_and_D_only(self):
+        self.assertEqual(configuration()['d_toolset'],'baseline')
+        self.assertEqual(configuration(dict(architecture='D',d_toolset='explicit_completion'))['d_toolset'],'explicit_completion')
+        for arch in 'ABC':
+            with self.assertRaises(ValueError):configuration(dict(architecture=arch,d_toolset='explicit_completion'))
+
+    def test_shared_mock_integration_reports_four_tasks_once(self):
+        with tempfile.TemporaryDirectory() as out:
+            s=run_comparison(dict(architecture='D',d_toolset='explicit_completion',clock_mode='simulated',
+                output_dir=out,ticks=3000))
+            self.assertTrue(s['mission_complete']);self.assertEqual(s['duplicate_task_completions'],0)
+            self.assertEqual(s['d_toolset'],'explicit_completion');self.assertTrue(s['all_dispatched_actions_guarded'])
+            self.assertFalse(s['llm_inference'])
+            ev=[json.loads(line) for f in Path(out).glob('Drone*/decision_history.jsonl') for line in f.read_text().splitlines()]
+            self.assertEqual(sum(x['event']=='completion_report_applied' for x in ev),4)
+
+    def test_two_agents_complete_four_tasks_through_multiple_reports(self):
+        with tempfile.TemporaryDirectory() as root:
+            mission=json.loads(Path('configs/phase12/mission.example.json').read_text())
+            mission['vehicles']={k:v for k,v in mission['vehicles'].items() if k in ('Drone1','Drone2')}
+            path=Path(root)/'mission.json';path.write_text(json.dumps(mission))
+            s=run_comparison(dict(architecture='D',d_toolset='explicit_completion',clock_mode='simulated',
+                mission_config=str(path),initial_assignments=dict(Drone1=['SEARCH_SECTOR_A','SEARCH_SECTOR_B'],
+                Drone2=['SEARCH_SECTOR_C','SEARCH_SECTOR_D']),output_dir=str(Path(root)/'run'),ticks=3000))
+            self.assertTrue(s['mission_complete']);self.assertEqual(s['duplicate_task_completions'],0)
+            self.assertTrue(s['all_dispatched_actions_guarded']);self.assertEqual(len(s['completed_task_ids']),4)

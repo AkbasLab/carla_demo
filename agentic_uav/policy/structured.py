@@ -30,6 +30,7 @@ TOOLS={
  'change_role':{'new_role':'role','reason_code':'reason'},
  'request_help':{'reason_code':'reason'},
  'report_target':{'observation_id':'str'},
+ 'report_task_complete':{'task_id':'str','task_version':'int'},
  'start_search':{'task_id':'str','task_version':'int'},
  'go_to_waypoint':{'task_id':'str','task_version':'int','waypoint_index':'int','speed_mps':'positive'},
  'act_as_relay':{},'return_home':{},'hold':{'duration_s':'positive'},
@@ -211,6 +212,8 @@ class ReplayProvider:
     def generate(self,prompt):
         c=json.loads(prompt);active=c['current_task'];role=c['current_role']
         params={};tool='hold'
+        if 'report_task_complete' in c.get('tool_candidates',{}):
+            return json.dumps(decision_example('report_task_complete',c['tool_candidates']['report_task_complete'][0]))
         if active and active['executable']:
             tool='start_search';params=dict(task_id=active['task_id'],task_version=active['version'])
             if c.get('approach_validation',{}).get('feasible') is False:
