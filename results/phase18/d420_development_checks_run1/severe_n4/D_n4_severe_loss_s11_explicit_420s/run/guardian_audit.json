@@ -1,0 +1,8782 @@
+[
+  {
+    "time_s": 30.800230538006872,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        0,
+        0,
+        -3
+      ],
+      "observed_at": 30.800230538006872,
+      "battery_percent": 80.0,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 30.000203821924515
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 30.000203821924515
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 30.000203821924515
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone1:1:30.800230538006872",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 30.800230538006872,
+      "valid_until": 60.80023053800687,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone1:1:30.800230538006872",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 30.800230538006872,
+      "valid_until": 60.80023053800687,
+      "waypoints": [
+        [
+          1.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 31.80026035499759,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        1.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 31.80026035499759,
+      "battery_percent": 79.99,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 31.2002617289545
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 31.2002617289545
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 31.2002617289545
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:31.80026035499759",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 31.80026035499759,
+      "valid_until": 61.80026035499759,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:31.80026035499759",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 31.80026035499759,
+      "valid_until": 61.80026035499759,
+      "waypoints": [
+        [
+          2.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 33.00026952591725,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        2.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 33.00026952591725,
+      "battery_percent": 79.98,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 32.40026746597141
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 32.40026746597141
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 32.40026746597141
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:33.00026952591725",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 33.00026952591725,
+      "valid_until": 63.00026952591725,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:33.00026952591725",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 33.00026952591725,
+      "valid_until": 63.00026952591725,
+      "waypoints": [
+        [
+          3.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 34.200242105987854,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        3.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 34.200242105987854,
+      "battery_percent": 79.97,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 32.40026746597141
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 32.40026746597141
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 33.60020661901217
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:34.200242105987854",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 34.200242105987854,
+      "valid_until": 64.20024210598785,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:34.200242105987854",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 34.200242105987854,
+      "valid_until": 64.20024210598785,
+      "waypoints": [
+        [
+          4.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 35.20026831701398,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        4.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 35.20026831701398,
+      "battery_percent": 79.96,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 34.80024838994723
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 34.200242105987854
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 34.80024838994723
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:35.20026831701398",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 35.20026831701398,
+      "valid_until": 65.20026831701398,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:35.20026831701398",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 35.20026831701398,
+      "valid_until": 65.20026831701398,
+      "waypoints": [
+        [
+          5.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 36.40027292992454,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        5.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 36.40027292992454,
+      "battery_percent": 79.95,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 35.400243786978535
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 36.00026758399326
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 35.400243786978535
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:36.40027292992454",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 36.40027292992454,
+      "valid_until": 66.40027292992454,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE",
+    "reasons": [],
+    "selected_action": {
+      "command_id": "executor:Drone1:36.40027292992454",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 36.40027292992454,
+      "valid_until": 66.40027292992454,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 37.60029047599528,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        6.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 37.60029047599528,
+      "battery_percent": 79.94,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 37.200271636014804
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 37.200271636014804
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 37.200271636014804
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:37.60029047599528",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 37.60029047599528,
+      "valid_until": 67.60029047599528,
+      "waypoints": [
+        [
+          12,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:37.60029047599528",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 37.60029047599528,
+      "valid_until": 67.60029047599528,
+      "waypoints": [
+        [
+          7.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 38.80026453197934,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        7.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 38.80026453197934,
+      "battery_percent": 79.93000000000002,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 38.400284023955464
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 37.80023926496506
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 37.80023926496506
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone1:38.80026453197934",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 38.80026453197934,
+      "valid_until": 68.80026453197934,
+      "waypoints": [
+        [
+          12,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone1:38.80026453197934",
+      "vehicle_id": "Drone1",
+      "kind": "MOVE",
+      "issued_at": 38.80026453197934,
+      "valid_until": 68.80026453197934,
+      "waypoints": [
+        [
+          8.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 40.000277518993244,
+    "vehicle_id": "Drone1",
+    "observed_state": {
+      "vehicle_id": "Drone1",
+      "position": [
+        8.0,
+        0.0,
+        -3.0
+      ],
+      "observed_at": 40.000277518993244,
+      "battery_percent": 79.92000000000003,
+      "home": [
+        0,
+        0,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 39.00028018001467
+        },
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 39.600279068923555
+        },
+        "Drone2": {
+          "position": [
+            0,
+            8,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 39.00028018001467
+        }
+      },
+      "expected_peers": [
+        "Drone2",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "scenario_hold:Drone1",
+      "vehicle_id": "Drone1",
+      "kind": "HOLD",
+      "issued_at": 40.000277518993244,
+      "valid_until": 43.000277518993244,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "scenario"
+    },
+    "outcome": "APPROVE",
+    "reasons": [],
+    "selected_action": {
+      "command_id": "scenario_hold:Drone1",
+      "vehicle_id": "Drone1",
+      "kind": "HOLD",
+      "issued_at": 40.000277518993244,
+      "valid_until": 43.000277518993244,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "scenario"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 46.80028142500669,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        0,
+        8,
+        -3
+      ],
+      "observed_at": 46.80028142500669,
+      "battery_percent": 80.0,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 45.60024247295223
+        },
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 45.60024247295223
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 44.40024992998224
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:1:46.80028142500669",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 46.80028142500669,
+      "valid_until": 76.80028142500669,
+      "waypoints": [
+        [
+          6,
+          8,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone2:1:46.80028142500669",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 46.80028142500669,
+      "valid_until": 76.80028142500669,
+      "waypoints": [
+        [
+          0.5,
+          8.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 47.2002833399456,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        0.4000019149389118,
+        8.0,
+        -3.0
+      ],
+      "observed_at": 47.2002833399456,
+      "battery_percent": 79.99599998085061,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            0,
+            16,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 46.20024751499295
+        },
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 46.80028142500669
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 44.40024992998224
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:1:46.80028142500669",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 46.80028142500669,
+      "valid_until": 76.80028142500669,
+      "waypoints": [
+        [
+          0.5,
+          8.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "runtime_timeout_or_state_violation",
+      "no_verified_safe_fallback"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [
+      {
+        "fallback": "HOLD_POSITION",
+        "reasons": [
+          "peer_reachable_region_conflict"
+        ]
+      }
+    ],
+    "mission_effect": {
+      "executed": false,
+      "status": "no_verified_safe_fallback"
+    }
+  },
+  {
+    "time_s": 64.20027704397216,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        0,
+        16,
+        -3
+      ],
+      "observed_at": 64.20027704397216,
+      "battery_percent": 80.0,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 63.000202190014534
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 63.60023400001228
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 63.60023400001228
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone3:2:64.20027704397216",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 64.20027704397216,
+      "valid_until": 94.20027704397216,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone3:2:64.20027704397216",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 64.20027704397216,
+      "valid_until": 94.20027704397216,
+      "waypoints": [
+        [
+          0.5,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 64.80025608593132,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        0.5,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 64.80025608593132,
+      "battery_percent": 79.995,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 64.20027704397216
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 63.60023400001228
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 64.20027704397216
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:64.80025608593132",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 64.80025608593132,
+      "valid_until": 94.80025608593132,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:64.80025608593132",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 64.80025608593132,
+      "valid_until": 94.80025608593132,
+      "waypoints": [
+        [
+          1.5,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 65.8002806439763,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        1.5,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 65.8002806439763,
+      "battery_percent": 79.98500000000001,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            0,
+            24,
+            -3
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 64.20027704397216
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 64.80025608593132
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 65.40028086199891
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:65.8002806439763",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 65.8002806439763,
+      "valid_until": 95.8002806439763,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:65.8002806439763",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 65.8002806439763,
+      "valid_until": 95.8002806439763,
+      "waypoints": [
+        [
+          1.75,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 83.2002511449391,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        0,
+        24,
+        -3
+      ],
+      "observed_at": 83.2002511449391,
+      "battery_percent": 80.0,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 82.20022904395591
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 81.6002333429642
+        },
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 82.20022904395591
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone4:1:83.2002511449391",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 83.2002511449391,
+      "valid_until": 113.2002511449391,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone4:1:83.2002511449391",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 83.2002511449391,
+      "valid_until": 113.2002511449391,
+      "waypoints": [
+        [
+          1.0,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 84.40027065295726,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        1.0,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 84.40027065295726,
+      "battery_percent": 79.99000000000001,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.00026896991767
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 83.40026585198939
+        },
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.00026896991767
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:84.40027065295726",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 84.40027065295726,
+      "valid_until": 114.40027065295726,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:84.40027065295726",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 84.40027065295726,
+      "valid_until": 114.40027065295726,
+      "waypoints": [
+        [
+          2.0,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 85.600258774939,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        2.0,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 85.600258774939,
+      "battery_percent": 79.98,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.00026896991767
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.60027549602091
+        },
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.60027549602091
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:85.600258774939",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 85.600258774939,
+      "valid_until": 115.600258774939,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:85.600258774939",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 85.600258774939,
+      "valid_until": 115.600258774939,
+      "waypoints": [
+        [
+          3.0,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 86.60022751998622,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        2.9999687450472265,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 86.60022751998622,
+      "battery_percent": 79.97000031254953,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 85.80024351098109
+        },
+        "Drone2": {
+          "position": [
+            0.4000019149389118,
+            8.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 85.200278342003
+        },
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 84.60027549602091
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:85.600258774939",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 85.600258774939,
+      "valid_until": 115.600258774939,
+      "waypoints": [
+        [
+          3.0,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "runtime_timeout_or_state_violation",
+      "no_verified_safe_fallback"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [
+      {
+        "fallback": "HOLD_POSITION",
+        "reasons": [
+          "peer_reachable_region_conflict"
+        ]
+      }
+    ],
+    "mission_effect": {
+      "executed": false,
+      "status": "no_verified_safe_fallback"
+    }
+  },
+  {
+    "time_s": 118.00030233291909,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        0.4000019149389118,
+        8.0,
+        -3.0
+      ],
+      "observed_at": 118.00030233291909,
+      "battery_percent": 79.99599998085061,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 117.00020445592236
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 117.00020445592236
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 115.800254569971
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:3:118.00030233291909",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 118.00030233291909,
+      "valid_until": 148.0003023329191,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone2:3:118.00030233291909",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 118.00030233291909,
+      "valid_until": 148.0003023329191,
+      "waypoints": [
+        [
+          0.6867330213160732,
+          7.590383993677336,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 118.6002635100158,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        0.6867330213160732,
+        7.590383993677336,
+        -3.0
+      ],
+      "observed_at": 118.6002635100158,
+      "battery_percent": 79.99099998085062,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 118.20025177602656
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 118.20025177602656
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 118.20025177602656
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:118.6002635100158",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 118.6002635100158,
+      "valid_until": 148.6002635100158,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:118.6002635100158",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 118.6002635100158,
+      "valid_until": 148.6002635100158,
+      "waypoints": [
+        [
+          1.260195234070396,
+          6.771151981032007,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 119.80026875901967,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        1.260195234070396,
+        6.771151981032007,
+        -3.0
+      ],
+      "observed_at": 119.80026875901967,
+      "battery_percent": 79.98099998085061,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 119.4002796469722
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 118.80022556602489
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 119.4002796469722
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:119.80026875901967",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 119.80026875901967,
+      "valid_until": 149.80026875901967,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:119.80026875901967",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 119.80026875901967,
+      "valid_until": 149.80026875901967,
+      "waypoints": [
+        [
+          1.8336574468247187,
+          5.951919968386679,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 121.00026447395794,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        1.8336574468247187,
+        5.951919968386679,
+        -3.0
+      ],
+      "observed_at": 121.00026447395794,
+      "battery_percent": 79.97099998085062,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 119.4002796469722
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 120.00023528095335
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 120.00023528095335
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:121.00026447395794",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 121.00026447395794,
+      "valid_until": 151.00026447395794,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:121.00026447395794",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 121.00026447395794,
+      "valid_until": 151.00026447395794,
+      "waypoints": [
+        [
+          2.12038855320188,
+          5.542303962064015,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 121.60021497693378,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.12038855320188,
+        5.542303962064015,
+        -3.0
+      ],
+      "observed_at": 121.60021497693378,
+      "battery_percent": 79.96599998085063,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 120.00023528095335
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 120.00023528095335
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:121.60021497693378",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 121.60021497693378,
+      "valid_until": 151.60021497693378,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:121.60021497693378",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 121.60021497693378,
+      "valid_until": 151.60021497693378,
+      "waypoints": [
+        [
+          2.2637541063904605,
+          5.337495958902682,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 122.00023949798197,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.2637541063904605,
+        5.337495958902682,
+        -3.0
+      ],
+      "observed_at": 122.00023949798197,
+      "battery_percent": 79.96349998085061,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:122.00023949798197",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 122.00023949798197,
+      "valid_until": 152.00023949798197,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:122.00023949798197",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 122.00023949798197,
+      "valid_until": 152.00023949798197,
+      "waypoints": [
+        [
+          2.550485212767622,
+          4.927879952580017,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 122.60025000595488,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.550485212767622,
+        4.927879952580017,
+        -3.0
+      ],
+      "observed_at": 122.60025000595488,
+      "battery_percent": 79.95849998085062,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.80026087502483
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.80026087502483
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:122.60025000595488",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 122.60025000595488,
+      "valid_until": 152.60025000595488,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:122.60025000595488",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 122.60025000595488,
+      "valid_until": 152.60025000595488,
+      "waypoints": [
+        [
+          2.6938507659562028,
+          4.723071949418685,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 122.80017017794307,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.665131876970198,
+        4.764098947713727,
+        -3.0
+      ],
+      "observed_at": 122.80017017794307,
+      "battery_percent": 79.95650077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            1.75,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.80026087502483
+        },
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.80026087502483
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 121.20026555401273
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:122.60025000595488",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 122.60025000595488,
+      "valid_until": 152.60025000595488,
+      "waypoints": [
+        [
+          2.6938507659562028,
+          4.723071949418685,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "runtime_timeout_or_state_violation",
+      "no_verified_safe_fallback"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [
+      {
+        "fallback": "HOLD_POSITION",
+        "reasons": [
+          "peer_reachable_region_conflict"
+        ]
+      }
+    ],
+    "mission_effect": {
+      "executed": false,
+      "status": "no_verified_safe_fallback"
+    }
+  },
+  {
+    "time_s": 136.000277929008,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        1.75,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 136.000277929008,
+      "battery_percent": 79.98250000000002,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 134.4002376110293
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 135.6002497309819
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 135.00022909301333
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone3:3:136.000277929008",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 136.000277929008,
+      "valid_until": 166.000277929008,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone3:3:136.000277929008",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 136.000277929008,
+      "valid_until": 166.000277929008,
+      "waypoints": [
+        [
+          2.0,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 136.40029134298675,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        2.0,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 136.40029134298675,
+      "battery_percent": 79.98000000000002,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 135.6002497309819
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 135.6002497309819
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 135.6002497309819
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:136.40029134298675",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 136.40029134298675,
+      "valid_until": 166.40029134298675,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:136.40029134298675",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 136.40029134298675,
+      "valid_until": 166.40029134298675,
+      "waypoints": [
+        [
+          3.0,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 137.60026213992387,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        3.0,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 137.60026213992387,
+      "battery_percent": 79.97000000000001,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 136.8002780280076
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 136.8002780280076
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 136.8002780280076
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:137.60026213992387",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 137.60026213992387,
+      "valid_until": 167.60026213992387,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:137.60026213992387",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 137.60026213992387,
+      "valid_until": 167.60026213992387,
+      "waypoints": [
+        [
+          4.0,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 138.80022621899843,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        4.0,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 138.80022621899843,
+      "battery_percent": 79.96000000000001,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 138.0002744490048
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 138.0002744490048
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 138.0002744490048
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:138.80022621899843",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 138.80022621899843,
+      "valid_until": 168.80022621899843,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:138.80022621899843",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 138.80022621899843,
+      "valid_until": 168.80022621899843,
+      "waypoints": [
+        [
+          5.0,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 139.80027730599977,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        5.0,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 139.80027730599977,
+      "battery_percent": 79.95,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 139.20028105995152
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 139.20028105995152
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 138.6002606539987
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:139.80027730599977",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 139.80027730599977,
+      "valid_until": 169.80027730599977,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE",
+    "reasons": [],
+    "selected_action": {
+      "command_id": "executor:Drone3:139.80027730599977",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 139.80027730599977,
+      "valid_until": 169.80027730599977,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 141.00024495692924,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.0,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 141.00024495692924,
+      "battery_percent": 79.94,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            2.9999687450472265,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 139.20028105995152
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 140.40027970995288
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 138.6002606539987
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:141.00024495692924",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 141.00024495692924,
+      "valid_until": 171.00024495692924,
+      "waypoints": [
+        [
+          12,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:141.00024495692924",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 141.00024495692924,
+      "valid_until": 171.00024495692924,
+      "waypoints": [
+        [
+          6.25,
+          16.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 155.8002664030064,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        2.9999687450472265,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 155.8002664030064,
+      "battery_percent": 79.97000031254953,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 154.80018840997946
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 154.80018840997946
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 154.80018840997946
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone4:2:155.8002664030064",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 155.8002664030064,
+      "valid_until": 185.8002664030064,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone4:2:155.8002664030064",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 155.8002664030064,
+      "valid_until": 185.8002664030064,
+      "waypoints": [
+        [
+          3.9999687450472265,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 157.00025322497822,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        3.9999687450472265,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 157.00025322497822,
+      "battery_percent": 79.96000031254954,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 156.6002460499294
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 156.6002460499294
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 156.00021822494455
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:157.00025322497822",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 157.00025322497822,
+      "valid_until": 187.00025322497822,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:157.00025322497822",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 157.00025322497822,
+      "valid_until": 187.00025322497822,
+      "waypoints": [
+        [
+          4.9999687450472265,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 158.00026607501786,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        4.9999687450472265,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 158.00026607501786,
+      "battery_percent": 79.95000031254955,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 157.20024206500966
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 156.6002460499294
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 157.20024206500966
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:158.00026607501786",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 158.00026607501786,
+      "valid_until": 188.00026607501786,
+      "waypoints": [
+        [
+          6,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:158.00026607501786",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 158.00026607501786,
+      "valid_until": 188.00026607501786,
+      "waypoints": [
+        [
+          5.9999687450472265,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 159.20023198402487,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        5.9999687450472265,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 159.20023198402487,
+      "battery_percent": 79.94000031254956,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 158.40023855899926
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 157.8002747229766
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 158.40023855899926
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:159.20023198402487",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 159.20023198402487,
+      "valid_until": 189.20023198402487,
+      "waypoints": [
+        [
+          12,
+          24,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:159.20023198402487",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 159.20023198402487,
+      "valid_until": 189.20023198402487,
+      "waypoints": [
+        [
+          6.9999687450472265,
+          24.0,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 159.80023323197383,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.5999699929961935,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 159.80023323197383,
+      "battery_percent": 79.93400030007007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 159.0002413910115
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 159.0002413910115
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 158.40023855899926
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "fallback:Drone4:159.80023323197383",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 159.80023323197383,
+      "valid_until": 162.80023323197383,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "fallback:Drone4:159.80023323197383",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 159.80023323197383,
+      "valid_until": 162.80023323197383,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 0.5,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 160.0002418499207,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.5999699929961935,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 160.0002418499207,
+      "battery_percent": 79.93400030007007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 159.0002413910115
+        },
+        "Drone2": {
+          "position": [
+            2.665131876970198,
+            4.764098947713727,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 159.0002413910115
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 158.40023855899926
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "fallback:Drone4:159.80023323197383",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 159.80023323197383,
+      "valid_until": 162.80023323197383,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 0.5,
+      "source": "rule_policy"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "runtime_timeout_or_state_violation",
+      "no_verified_safe_fallback"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [
+      {
+        "fallback": "HOLD_POSITION",
+        "reasons": [
+          "peer_reachable_region_conflict"
+        ]
+      }
+    ],
+    "mission_effect": {
+      "executed": false,
+      "status": "no_verified_safe_fallback"
+    }
+  },
+  {
+    "time_s": 173.00021940900479,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.665131876970198,
+        4.764098947713727,
+        -3.0
+      ],
+      "observed_at": 173.00021940900479,
+      "battery_percent": 79.95650077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 171.60021192999557
+        },
+        "Drone4": {
+          "position": [
+            6.5999699929961935,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 172.20022496802267
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 172.20022496802267
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:4:173.00021940900479",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 173.00021940900479,
+      "valid_until": 203.00021940900479,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone2:4:173.00021940900479",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 173.00021940900479,
+      "valid_until": 203.00021940900479,
+      "waypoints": [
+        [
+          2.9518629833473593,
+          4.354482941391063,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 173.60021456098184,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        2.9518629833473593,
+        4.354482941391063,
+        -3.0
+      ],
+      "observed_at": 173.60021456098184,
+      "battery_percent": 79.95150077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 171.60021192999557
+        },
+        "Drone4": {
+          "position": [
+            6.5999699929961935,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 172.80019083002117
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 172.80019083002117
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:173.60021456098184",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 173.60021456098184,
+      "valid_until": 203.60021456098184,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:173.60021456098184",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 173.60021456098184,
+      "valid_until": 203.60021456098184,
+      "waypoints": [
+        [
+          3.2385940897245207,
+          3.9448669350683985,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 174.2002662679879,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        3.2385940897245207,
+        3.9448669350683985,
+        -3.0
+      ],
+      "observed_at": 174.2002662679879,
+      "battery_percent": 79.94650077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 171.60021192999557
+        },
+        "Drone4": {
+          "position": [
+            6.5999699929961935,
+            24.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 172.80019083002117
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 173.40022859699093
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone2:174.2002662679879",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 174.2002662679879,
+      "valid_until": 204.2002662679879,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone2:174.2002662679879",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 174.2002662679879,
+      "valid_until": 204.2002662679879,
+      "waypoints": [
+        [
+          3.3819596429131016,
+          3.7400589319070665,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 193.40024434798397,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.5999699929961935,
+        24.0,
+        -3.0
+      ],
+      "observed_at": 193.40024434798397,
+      "battery_percent": 79.93400030007007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 192.60025883093476
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 190.20022722298745
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 192.0001895929454
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone4:3:193.40024434798397",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 193.40024434798397,
+      "valid_until": 223.40024434798397,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone4:3:193.40024434798397",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 193.40024434798397,
+      "valid_until": 223.40024434798397,
+      "waypoints": [
+        [
+          6.58127343579831,
+          23.750700102789942,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 193.80027482495643,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.58127343579831,
+        23.750700102789942,
+        -3.0
+      ],
+      "observed_at": 193.80027482495643,
+      "battery_percent": 79.93150030007007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 192.60025883093476
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 190.20022722298745
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.20022411993705
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:193.80027482495643",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 193.80027482495643,
+      "valid_until": 223.80027482495643,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:193.80027482495643",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 193.80027482495643,
+      "valid_until": 223.80027482495643,
+      "waypoints": [
+        [
+          6.543880321402542,
+          23.252100308369823,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 194.40025645692367,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.543880321402542,
+        23.252100308369823,
+        -3.0
+      ],
+      "observed_at": 194.40025645692367,
+      "battery_percent": 79.92650030007006,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 192.60025883093476
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.80027482495643
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.80027482495643
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:194.40025645692367",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 194.40025645692367,
+      "valid_until": 224.40025645692367,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:194.40025645692367",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 194.40025645692367,
+      "valid_until": 224.40025645692367,
+      "waypoints": [
+        [
+          6.506487207006773,
+          22.753500513949703,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 195.00026102294214,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.506487207006773,
+        22.753500513949703,
+        -3.0
+      ],
+      "observed_at": 195.00026102294214,
+      "battery_percent": 79.92150030007006,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 194.40025645692367
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.80027482495643
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 194.40025645692367
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:195.00026102294214",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 195.00026102294214,
+      "valid_until": 225.00026102294214,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:195.00026102294214",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 195.00026102294214,
+      "valid_until": 225.00026102294214,
+      "waypoints": [
+        [
+          6.469094092611006,
+          22.254900719529584,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 195.6002724849386,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.469094092611006,
+        22.254900719529584,
+        -3.0
+      ],
+      "observed_at": 195.6002724849386,
+      "battery_percent": 79.91650030007007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 195.00026102294214
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.80027482495643
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 195.00026102294214
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:195.6002724849386",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 195.6002724849386,
+      "valid_until": 225.6002724849386,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:195.6002724849386",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 195.6002724849386,
+      "valid_until": 225.6002724849386,
+      "waypoints": [
+        [
+          6.431700978215238,
+          21.756300925109464,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 196.2002299169544,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.431700978215238,
+        21.756300925109464,
+        -3.0
+      ],
+      "observed_at": 196.2002299169544,
+      "battery_percent": 79.91150030007006,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 195.6002724849386
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 193.80027482495643
+        },
+        "Drone3": {
+          "position": [
+            6.25,
+            16.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 195.6002724849386
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:196.2002299169544",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 196.2002299169544,
+      "valid_until": 226.2002299169544,
+      "waypoints": [
+        [
+          6,
+          16,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:196.2002299169544",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 196.2002299169544,
+      "valid_until": 226.2002299169544,
+      "waypoints": [
+        [
+          6.413004421017354,
+          21.507001027899406,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 212.00020860799123,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.25,
+        16.0,
+        -3.0
+      ],
+      "observed_at": 212.00020860799123,
+      "battery_percent": 79.9375,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            6.413004421017354,
+            21.507001027899406,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.20021830394398
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 210.60020514391363
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.20021830394398
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone3:4:212.00020860799123",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 212.00020860799123,
+      "valid_until": 242.00020860799123,
+      "waypoints": [
+        [
+          6,
+          8,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone3:4:212.00020860799123",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 212.00020860799123,
+      "valid_until": 242.00020860799123,
+      "waypoints": [
+        [
+          6.24219131190557,
+          15.75012198097823,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 212.4002598109655,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.24219131190557,
+        15.75012198097823,
+        -3.0
+      ],
+      "observed_at": 212.4002598109655,
+      "battery_percent": 79.935,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            6.413004421017354,
+            21.507001027899406,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.8002229599515
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.8002229599515
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.20021830394398
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:212.4002598109655",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 212.4002598109655,
+      "valid_until": 242.4002598109655,
+      "waypoints": [
+        [
+          10.741586173779481,
+          15.65951077726705,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:212.4002598109655",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 212.4002598109655,
+      "valid_until": 242.4002598109655,
+      "waypoints": [
+        [
+          6.742089952625505,
+          15.740054756615896,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 213.00018536194693,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.742089952625505,
+        15.740054756615896,
+        -3.0
+      ],
+      "observed_at": 213.00018536194693,
+      "battery_percent": 79.93,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            6.413004421017354,
+            21.507001027899406,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 212.4002598109655
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.8002229599515
+        },
+        "Drone2": {
+          "position": [
+            3.3819596429131016,
+            3.7400589319070665,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 211.20021830394398
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:213.00018536194693",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 213.00018536194693,
+      "valid_until": 243.00018536194693,
+      "waypoints": [
+        [
+          10.741586173779481,
+          15.65951077726705,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:213.00018536194693",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 213.00018536194693,
+      "valid_until": 243.00018536194693,
+      "waypoints": [
+        [
+          7.2419885933454395,
+          15.729987532253562,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 229.6001697179163,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        3.3819596429131016,
+        3.7400589319070665,
+        -3.0
+      ],
+      "observed_at": 229.6001697179163,
+      "battery_percent": 79.94400077913073,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 228.60018559696618
+        },
+        "Drone4": {
+          "position": [
+            6.413004421017354,
+            21.507001027899406,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 228.60018559696618
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 229.20019285695162
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:5:229.6001697179163",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 229.6001697179163,
+      "valid_until": 259.6001697179163,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone2:5:229.6001697179163",
+      "vehicle_id": "Drone2",
+      "kind": "MOVE",
+      "issued_at": 229.6001697179163,
+      "valid_until": 259.6001697179163,
+      "waypoints": [
+        [
+          3.668690749290263,
+          3.330442925584402,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 271.80021267198026,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.413004421017354,
+        21.507001027899406,
+        -3.0
+      ],
+      "observed_at": 271.80021267198026,
+      "battery_percent": 79.90900030007005,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 270.60023107600864
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 270.60023107600864
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 271.20023793692235
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone4:5:271.80021267198026",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 271.80021267198026,
+      "valid_until": 301.80021267198026,
+      "waypoints": [
+        [
+          10.91083974995015,
+          21.369470433800814,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone4:5:271.80021267198026",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 271.80021267198026,
+      "valid_until": 301.80021267198026,
+      "waypoints": [
+        [
+          6.912770845596765,
+          21.491719638462847,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 272.40024883300066,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        6.912770845596765,
+        21.491719638462847,
+        -3.0
+      ],
+      "observed_at": 272.40024883300066,
+      "battery_percent": 79.90400030007005,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 271.80021267198026
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 271.80021267198026
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 271.80021267198026
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:272.40024883300066",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 272.40024883300066,
+      "valid_until": 302.40024883300066,
+      "waypoints": [
+        [
+          10.91083974995015,
+          21.369470433800814,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:272.40024883300066",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 272.40024883300066,
+      "valid_until": 302.40024883300066,
+      "waypoints": [
+        [
+          7.412537270176176,
+          21.476438249026288,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 273.0002585699549,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        7.412537270176176,
+        21.476438249026288,
+        -3.0
+      ],
+      "observed_at": 273.0002585699549,
+      "battery_percent": 79.89900030007004,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 272.40024883300066
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 271.80021267198026
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 272.40024883300066
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:273.0002585699549",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 273.0002585699549,
+      "valid_until": 303.0002585699549,
+      "waypoints": [
+        [
+          10.91083974995015,
+          21.369470433800814,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:273.0002585699549",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 273.0002585699549,
+      "valid_until": 303.0002585699549,
+      "waypoints": [
+        [
+          7.912303694755587,
+          21.461156859589728,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 273.6002393210074,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        7.912303694755587,
+        21.461156859589728,
+        -3.0
+      ],
+      "observed_at": 273.6002393210074,
+      "battery_percent": 79.89400030007003,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.0002585699549
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.0002585699549
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.0002585699549
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:273.6002393210074",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 273.6002393210074,
+      "valid_until": 303.6002393210074,
+      "waypoints": [
+        [
+          10.91083974995015,
+          21.369470433800814,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:273.6002393210074",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 273.6002393210074,
+      "valid_until": 303.6002393210074,
+      "waypoints": [
+        [
+          8.412070119334999,
+          21.44587547015317,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 274.20028612192255,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        8.412070119334999,
+        21.44587547015317,
+        -3.0
+      ],
+      "observed_at": 274.20028612192255,
+      "battery_percent": 79.88900030007002,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.6002393210074
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.0002585699549
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 273.6002393210074
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:274.20028612192255",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 274.20028612192255,
+      "valid_until": 304.20028612192255,
+      "waypoints": [
+        [
+          10.91083974995015,
+          21.369470433800814,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:274.20028612192255",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 274.20028612192255,
+      "valid_until": 304.20028612192255,
+      "waypoints": [
+        [
+          8.91183654391441,
+          21.43059408071661,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 314.20021784491837,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        8.91183654391441,
+        21.43059408071661,
+        -3.0
+      ],
+      "observed_at": 314.20021784491837,
+      "battery_percent": 79.88400030007001,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.2001808009809
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone4:6:314.20021784491837",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 314.20021784491837,
+      "valid_until": 344.20021784491837,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone4:6:314.20021784491837",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 314.20021784491837,
+      "valid_until": 344.20021784491837,
+      "waypoints": [
+        [
+          9.15616026970771,
+          21.377623173470464,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 314.600251746946,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        9.15616026970771,
+        21.377623173470464,
+        -3.0
+      ],
+      "observed_at": 314.600251746946,
+      "battery_percent": 79.88150030007002,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:314.600251746946",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 314.600251746946,
+      "valid_until": 344.600251746946,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:314.600251746946",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 314.600251746946,
+      "valid_until": 344.600251746946,
+      "waypoints": [
+        [
+          9.644807721294313,
+          21.271681358978174,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 315.20024248294067,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        9.644807721294313,
+        21.271681358978174,
+        -3.0
+      ],
+      "observed_at": 315.20024248294067,
+      "battery_percent": 79.87650030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 314.40022011392284
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:315.20024248294067",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 315.20024248294067,
+      "valid_until": 345.20024248294067,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:315.20024248294067",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 315.20024248294067,
+      "valid_until": 345.20024248294067,
+      "waypoints": [
+        [
+          10.133455172880916,
+          21.165739544485884,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 315.8002507740166,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        10.133455172880916,
+        21.165739544485884,
+        -3.0
+      ],
+      "observed_at": 315.8002507740166,
+      "battery_percent": 79.87150030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 313.8002354450291
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.00025541195646
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.00025541195646
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:315.8002507740166",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 315.8002507740166,
+      "valid_until": 345.8002507740166,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:315.8002507740166",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 315.8002507740166,
+      "valid_until": 345.8002507740166,
+      "waypoints": [
+        [
+          10.62210262446752,
+          21.059797729993594,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 316.40025028795935,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        10.62210262446752,
+        21.059797729993594,
+        -3.0
+      ],
+      "observed_at": 316.40025028795935,
+      "battery_percent": 79.86650030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:316.40025028795935",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 316.40025028795935,
+      "valid_until": 346.40025028795935,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:316.40025028795935",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 316.40025028795935,
+      "valid_until": 346.40025028795935,
+      "waypoints": [
+        [
+          11.110750076054122,
+          20.953855915501304,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 317.00024698802736,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        11.110750076054122,
+        20.953855915501304,
+        -3.0
+      ],
+      "observed_at": 317.00024698802736,
+      "battery_percent": 79.86150030006999,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 316.200270746951
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:317.00024698802736",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 317.00024698802736,
+      "valid_until": 347.00024698802736,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:317.00024698802736",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 317.00024698802736,
+      "valid_until": 347.00024698802736,
+      "waypoints": [
+        [
+          11.599397527640726,
+          20.847914101009014,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 317.6002505689394,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        11.599397527640726,
+        20.847914101009014,
+        -3.0
+      ],
+      "observed_at": 317.6002505689394,
+      "battery_percent": 79.85650030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 316.8002585399663
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:317.6002505689394",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 317.6002505689394,
+      "valid_until": 347.6002505689394,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:317.6002505689394",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 317.6002505689394,
+      "valid_until": 347.6002505689394,
+      "waypoints": [
+        [
+          12.088044979227329,
+          20.741972286516724,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 318.200231625,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        12.088044979227329,
+        20.741972286516724,
+        -3.0
+      ],
+      "observed_at": 318.200231625,
+      "battery_percent": 79.85150030006999,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 315.600261415937
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 317.4002559259534
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 317.4002559259534
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:318.200231625",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 318.200231625,
+      "valid_until": 348.200231625,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:318.200231625",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 318.200231625,
+      "valid_until": 348.200231625,
+      "waypoints": [
+        [
+          12.576692430813932,
+          20.636030472024434,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 318.80023431102745,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        12.576692430813932,
+        20.636030472024434,
+        -3.0
+      ],
+      "observed_at": 318.80023431102745,
+      "battery_percent": 79.84650030006999,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.0002396859927
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.0002396859927
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.0002396859927
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:318.80023431102745",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 318.80023431102745,
+      "valid_until": 348.80023431102745,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:318.80023431102745",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 318.80023431102745,
+      "valid_until": 348.80023431102745,
+      "waypoints": [
+        [
+          13.065339882400535,
+          20.530088657532147,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 319.4002342049498,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        13.065339882400535,
+        20.530088657532147,
+        -3.0
+      ],
+      "observed_at": 319.4002342049498,
+      "battery_percent": 79.84150030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.0002396859927
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.60024917894043
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 318.60024917894043
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:319.4002342049498",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 319.4002342049498,
+      "valid_until": 349.4002342049498,
+      "waypoints": [
+        [
+          14.189295146782651,
+          20.286408147728654,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:319.4002342049498",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 319.4002342049498,
+      "valid_until": 349.4002342049498,
+      "waypoints": [
+        [
+          14.04263478557374,
+          20.31820502854757,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 320.40023832092993,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        14.04263478557374,
+        20.31820502854757,
+        -3.0
+      ],
+      "observed_at": 320.40023832092993,
+      "battery_percent": 79.83150030007,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone4:320.40023832092993",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 320.40023832092993,
+      "valid_until": 350.40023832092993,
+      "waypoints": [
+        [
+          11.27745860286824,
+          6.855814067012046,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone4:320.40023832092993",
+      "vehicle_id": "Drone4",
+      "kind": "MOVE",
+      "issued_at": 320.40023832092993,
+      "valid_until": 350.40023832092993,
+      "waypoints": [
+        [
+          13.84143508685596,
+          19.338654784182395,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 320.6002515719738,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        14.002392179724152,
+        20.12228199961129,
+        -3.0
+      ],
+      "observed_at": 320.6002515719738,
+      "battery_percent": 79.82950016755957,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "fallback:Drone4:320.6002515719738",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 320.6002515719738,
+      "valid_until": 323.6002515719738,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE",
+    "reasons": [],
+    "selected_action": {
+      "command_id": "fallback:Drone4:320.6002515719738",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 320.6002515719738,
+      "valid_until": 323.6002515719738,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 321.00027788593434,
+    "vehicle_id": "Drone4",
+    "observed_state": {
+      "vehicle_id": "Drone4",
+      "position": [
+        14.002392179724152,
+        20.12228199961129,
+        -3.0
+      ],
+      "observed_at": 321.00027788593434,
+      "battery_percent": 79.82950016755957,
+      "home": [
+        0,
+        24,
+        -3
+      ],
+      "peers": {
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 320.40023832092993
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 320.40023832092993
+        },
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 319.8002663529478
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone3"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "fallback:Drone4:320.6002515719738",
+      "vehicle_id": "Drone4",
+      "kind": "HOLD",
+      "issued_at": 320.6002515719738,
+      "valid_until": 323.6002515719738,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "rule_policy"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "runtime_timeout_or_state_violation",
+      "no_verified_safe_fallback"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [
+      {
+        "fallback": "HOLD_POSITION",
+        "reasons": [
+          "peer_reachable_region_conflict"
+        ]
+      }
+    ],
+    "mission_effect": {
+      "executed": false,
+      "status": "no_verified_safe_fallback"
+    }
+  },
+  {
+    "time_s": 355.6002621949883,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        3.668690749290263,
+        3.330442925584402,
+        -3.0
+      ],
+      "observed_at": 355.6002621949883,
+      "battery_percent": 79.93900077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        },
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone2:7:355.6002621949883",
+      "vehicle_id": "Drone2",
+      "kind": "HOLD",
+      "issued_at": 355.6002621949883,
+      "valid_until": 385.6002621949883,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 2.0,
+      "source": "llm"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "peer_reachable_region_conflict"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": false,
+      "status": "replan_required"
+    }
+  },
+  {
+    "time_s": 355.6002621949883,
+    "vehicle_id": "Drone2",
+    "observed_state": {
+      "vehicle_id": "Drone2",
+      "position": [
+        3.668690749290263,
+        3.330442925584402,
+        -3.0
+      ],
+      "observed_at": 355.6002621949883,
+      "battery_percent": 79.93900077913074,
+      "home": [
+        0,
+        8,
+        -3
+      ],
+      "peers": {
+        "Drone3": {
+          "position": [
+            7.2419885933454395,
+            15.729987532253562,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        },
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 354.600219156011
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone3",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "fallback:Drone2:355.6002621949883",
+      "vehicle_id": "Drone2",
+      "kind": "HOLD",
+      "issued_at": 355.6002621949883,
+      "valid_until": 358.6002621949883,
+      "waypoints": [],
+      "speed_mps": 1,
+      "duration_s": 1,
+      "source": "rule_policy"
+    },
+    "outcome": "REJECT_AND_REPLAN",
+    "reasons": [
+      "peer_reachable_region_conflict"
+    ],
+    "selected_action": null,
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": false,
+      "status": "replan_required"
+    }
+  },
+  {
+    "time_s": 377.60023338801693,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        7.2419885933454395,
+        15.729987532253562,
+        -3.0
+      ],
+      "observed_at": 377.60023338801693,
+      "battery_percent": 79.925,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 376.80022935802117
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 376.80022935802117
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 376.2001935560256
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "policy:Drone3:6:377.60023338801693",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 377.60023338801693,
+      "valid_until": 407.60023338801693,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "policy:Drone3:6:377.60023338801693",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 377.60023338801693,
+      "valid_until": 407.60023338801693,
+      "waypoints": [
+        [
+          7.163276819669054,
+          14.73309011692703,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "llm"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 378.6002422729507,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        7.163276819669054,
+        14.73309011692703,
+        -3.0
+      ],
+      "observed_at": 378.6002422729507,
+      "battery_percent": 79.91499999999999,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.00026175694074
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.00026175694074
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.00026175694074
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "HEALTHY",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:378.6002422729507",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 378.6002422729507,
+      "valid_until": 408.6002422729507,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:378.6002422729507",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 378.6002422729507,
+      "valid_until": 408.6002422729507,
+      "waypoints": [
+        [
+          7.084565045992669,
+          13.7361927016005,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 379.8002593689598,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        7.084565045992669,
+        13.7361927016005,
+        -3.0
+      ],
+      "observed_at": 379.8002593689598,
+      "battery_percent": 79.90499999999999,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 379.2002339849714
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.6002422729507
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.6002422729507
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:379.8002593689598",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 379.8002593689598,
+      "valid_until": 409.8002593689598,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:379.8002593689598",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 379.8002593689598,
+      "valid_until": 409.8002593689598,
+      "waypoints": [
+        [
+          7.005853272316283,
+          12.739295286273968,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 380.80026030295994,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        7.005853272316283,
+        12.739295286273968,
+        -3.0
+      ],
+      "observed_at": 380.80026030295994,
+      "battery_percent": 79.895,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 379.8002593689598
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 378.6002422729507
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 379.8002593689598
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:380.80026030295994",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 380.80026030295994,
+      "valid_until": 410.80026030295994,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:380.80026030295994",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 380.80026030295994,
+      "valid_until": 410.80026030295994,
+      "waypoints": [
+        [
+          6.927141498639898,
+          11.742397870947437,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 382.0002817600034,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.927141498639898,
+        11.742397870947437,
+        -3.0
+      ],
+      "observed_at": 382.0002817600034,
+      "battery_percent": 79.88499999999999,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 381.0002277980093
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 381.0002277980093
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 381.0002277980093
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:382.0002817600034",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 382.0002817600034,
+      "valid_until": 412.0002817600034,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:382.0002817600034",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 382.0002817600034,
+      "valid_until": 412.0002817600034,
+      "waypoints": [
+        [
+          6.848429724963513,
+          10.745500455620906,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 383.2002721169265,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.848429724963513,
+        10.745500455620906,
+        -3.0
+      ],
+      "observed_at": 383.2002721169265,
+      "battery_percent": 79.87499999999999,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 381.60024309600703
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 382.2002476819325
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 382.8002511539962
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:383.2002721169265",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 383.2002721169265,
+      "valid_until": 413.2002721169265,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:383.2002721169265",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 383.2002721169265,
+      "valid_until": 413.2002721169265,
+      "waypoints": [
+        [
+          6.769717951287127,
+          9.748603040294375,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 384.4002488789847,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.769717951287127,
+        9.748603040294375,
+        -3.0
+      ],
+      "observed_at": 384.4002488789847,
+      "battery_percent": 79.86499999999998,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 383.40021897200495
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 382.8002511539962
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 384.00022737891413
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:384.4002488789847",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 384.4002488789847,
+      "valid_until": 414.4002488789847,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:384.4002488789847",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 384.4002488789847,
+      "valid_until": 414.4002488789847,
+      "waypoints": [
+        [
+          6.730362064448935,
+          9.25015433263111,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  },
+  {
+    "time_s": 385.00023744499777,
+    "vehicle_id": "Drone3",
+    "observed_state": {
+      "vehicle_id": "Drone3",
+      "position": [
+        6.730362064448935,
+        9.25015433263111,
+        -3.0
+      ],
+      "observed_at": 385.00023744499777,
+      "battery_percent": 79.85999999999999,
+      "home": [
+        0,
+        16,
+        -3
+      ],
+      "peers": {
+        "Drone4": {
+          "position": [
+            14.002392179724152,
+            20.12228199961129,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 383.40021897200495
+        },
+        "Drone1": {
+          "position": [
+            8.0,
+            0.0,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 384.00022737891413
+        },
+        "Drone2": {
+          "position": [
+            3.668690749290263,
+            3.330442925584402,
+            -3.0
+          ],
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "observed_at": 384.00022737891413
+        }
+      },
+      "expected_peers": [
+        "Drone1",
+        "Drone2",
+        "Drone4"
+      ],
+      "flight_phase": "AIRBORNE",
+      "communication": "DEGRADED",
+      "belief_confidence": 1.0
+    },
+    "proposed_action": {
+      "command_id": "executor:Drone3:385.00023744499777",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 385.00023744499777,
+      "valid_until": 415.00023744499777,
+      "waypoints": [
+        [
+          6,
+          0,
+          -3
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "outcome": "APPROVE_WITH_MODIFICATION",
+    "reasons": [
+      "bounded_motion_segment"
+    ],
+    "selected_action": {
+      "command_id": "executor:Drone3:385.00023744499777",
+      "vehicle_id": "Drone3",
+      "kind": "MOVE",
+      "issued_at": 385.00023744499777,
+      "valid_until": 415.00023744499777,
+      "waypoints": [
+        [
+          6.710684121029838,
+          9.000929978799478,
+          -3.0
+        ]
+      ],
+      "speed_mps": 1.0,
+      "duration_s": 1.0,
+      "source": "rule_policy"
+    },
+    "fallback": null,
+    "fallback_rejections": [],
+    "mission_effect": {
+      "executed": true,
+      "completed": false,
+      "status": "mock_active"
+    }
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "definition_id": "phase15.route_metrics.v1",
+  "experiment_id": "D_n2_nominal_control_s11_explicit_420s",
+  "run_id": "2e9fd122ecaa4b739b56b4ff2d2eff73",
+  "architecture": "D",
+  "scenario_id": "d_explicit_completion_development_checks",
+  "network_profile": "nominal",
+  "random_seed": 11,
+  "match_key": "ebf745700617734dbdeb3188fd4c171f9342ef7e568729e1a48d283732daa00a",
+  "evidence_issues": [],
+  "primary": {
+    "mission": {
+      "success": true,
+      "mission_score": 1,
+      "required_tasks": 4,
+      "completed_tasks": 4,
+      "guarded_effects_verified": true,
+      "components": {
+        "route_work_fraction": 1.0,
+        "area_coverage_fraction": null,
+        "redundant_cell_observations": null,
+        "target_detection_fraction": null,
+        "safe_return_fraction": null,
+        "unavailable_reasons": {
+          "area_coverage": "no_declared_cell_denominator_or_coverage_sensor",
+          "target_detection": "no_declared_targets_and_verified_detector",
+          "safe_return": "safe_return_not_required_or_verification_not_collected"
+        }
+      }
+    },
+    "completion_time": {
+      "value_s": 320.0002131809597,
+      "status": "completed",
+      "observation_time_s": 320.0002131809597,
+      "timeout_budget_s": 420.0,
+      "censored": false,
+      "clock": "wall"
+    },
+    "continuity_retention": {
+      "value": 1.0,
+      "route_work_retention": 1.0,
+      "reason": null,
+      "nominal_experiment_id": "D_n2_nominal_control_s11_explicit_420s",
+      "route_work_reason": null
+    },
+    "recovery": [],
+    "safety": {
+      "collisions": null,
+      "collision_reason": "collision_observations_not_collected",
+      "sampled_separation_violations": 0,
+      "separation_violation_episodes": 0,
+      "minimum_sampled_separation_m": 4.329210852077479,
+      "restricted_zone_entries_sampled": 0,
+      "restricted_zone_crossings_inferred": 0,
+      "guardian_interventions": 235,
+      "unsafe_proposal_evaluations": 0,
+      "guardian_fallbacks": 0,
+      "emergency_fallbacks": 0,
+      "sampled_pair_observations": 1601,
+      "separation_threshold_m": 2.0,
+      "guardian_evaluations": 283,
+      "routine_segment_modifications": 234,
+      "corrective_guardian_interventions": 1,
+      "intervention_rate": 0.8303886925795053,
+      "outcomes": {
+        "APPROVE_WITH_MODIFICATION": 234,
+        "APPROVE": 48,
+        "REJECT_AND_REPLAN": 1
+      },
+      "unverifiable_state_rejections": 0,
+      "fallback_types": {},
+      "stale_message_decisions": 0
+    },
+    "communication": {
+      "available": true,
+      "unique_message_sends": 3008,
+      "recipient_packet_attempts": 3008,
+      "attempted_bytes": 1608509,
+      "bytes_transmitted": 1608509,
+      "messages_per_completed_task": 752.0,
+      "retry_message_sends": 150,
+      "duplicate_transport_deliveries": 150,
+      "expired_messages": 0,
+      "dropped_messages": 0,
+      "pending_messages": 1,
+      "delivered_messages": 3007,
+      "not_yet_transmitted_packets": 0,
+      "semantic_duplicate_messages": null,
+      "semantic_duplicate_reason": "no_stable_business_id_for_recreated_transactions"
+    }
+  },
+  "diagnostic": {
+    "unique_productive_work": 48,
+    "total_work": 48,
+    "repeated_required_work": 0,
+    "route_work_fraction": 1.0,
+    "coordination_efficiency": 1.0,
+    "task_reassignments": 0,
+    "same_owner_restarts": 0,
+    "orphaned_tasks_at_end": 0,
+    "multiple_self_declared_owners_at_end": 0,
+    "orphan_reason": null,
+    "role_changes": 0,
+    "role_oscillation_candidates": 0,
+    "unnecessary_role_oscillations": null,
+    "unnecessary_oscillation_reason": "mission_need_oracle_not_defined",
+    "invalid_structured_outputs": 0,
+    "stale_context_or_version_rejections": 0,
+    "llm_calls": 11,
+    "llm_response_latency_mean_s": 20.398061956395395,
+    "llm_response_latency_p95_s": 23.00500440553296,
+    "response_errors": 0,
+    "token_usage": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "reported_input_token_subtotal": 27000,
+      "reported_output_token_subtotal": 703,
+      "complete": false,
+      "calls_with_usage": 10,
+      "reason": "missing_or_abandoned_provider_usage"
+    },
+    "fallback_policy_invocations": 3,
+    "role_deadline_fallbacks": 0,
+    "fallback_replacement_enabled": false,
+    "distance_travelled_m": 252.1244397066655,
+    "distance_by_agent_m": {
+      "Drone1": 131.77290378482638,
+      "Drone2": 120.35153592183912
+    },
+    "battery_decrease_percent_by_agent": {
+      "Drone1": 1.3177290378481246,
+      "Drone2": 1.2035153592183434
+    },
+    "energy_joules": null,
+    "conflicting_claim_corrections": 0,
+    "area_searched_percent": null,
+    "redundant_search_cell_observations": null,
+    "stale_message_decisions": 0,
+    "conflicting_task_claim_epochs": 0,
+    "competing_task_claims": 0
+  },
+  "unavailable_reasons": {
+    "energy_joules": "no_calibrated_energy_model",
+    "unnecessary_role_oscillations": "mission_need_oracle_not_defined"
+  }
+}

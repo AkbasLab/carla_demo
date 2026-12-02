@@ -1,0 +1,32 @@
+{
+  "agent_id": "Drone3",
+  "memory": [
+    {
+      "time_s": 70.20026963000419,
+      "selected_tool": "deterministic_fallback",
+      "result": {
+        "status": "deterministic_fallback",
+        "reason_code": "inference_timeout"
+      }
+    },
+    {
+      "time_s": 165.8002719989745,
+      "selected_tool": "deterministic_fallback",
+      "result": {
+        "status": "deterministic_fallback",
+        "reason_code": "completion_report_deadline"
+      }
+    },
+    {
+      "time_s": 177.00028708495665,
+      "selected_tool": "hold",
+      "parameters": {
+        "duration_s": 2.0
+      },
+      "result": {
+        "status": "guarded_skill_dispatched",
+        "kind": "HOLD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{"time_s": 1.0112999007105827e-05, "agent_id": "Drone1", "event": "v2_policy_waiting_for_safe_context", "reasons": ["missing_peer_beliefs"]}
+{"time_s": 1.000278047984466, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 1.8003183479886502, "agent_id": "Drone1", "event": "deadline_bid_submitted", "task_id": "SEARCH_SECTOR_A", "version": 1, "deadline": 6.000010112999007, "remaining_s": 4.199691765010357, "estimated_admission_s": 30.0, "estimated_inference_s": 30.0, "source": "deterministic_deadline_guard"}
+{"time_s": 3.0002478489186615, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}
+{"time_s": 3.6002928250236437, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 6.000248478958383, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}
+{"time_s": 6.000248478958383, "agent_id": "Drone1", "event": "coordination_membership_observed", "eligible_peers": ["Drone2"], "timeout_s": 3.0, "physical_peers_retained": ["Drone2"], "assumption": "local_timeout_not_partition_consensus"}
+{"time_s": 6.400259997928515, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 9.000246624927968, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}
+{"time_s": 9.400288569973782, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 14.200287422980182, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:55:tx:80"}
+{"time_s": 15.400279495981522, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:55:tx:87"}
+{"time_s": 16.600276211975142, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:55:tx:94"}
+{"time_s": 19.00028283696156, "agent_id": "Drone1", "event": "delivered_bid_evidence_reconciled", "task_id": "SEARCH_SECTOR_B", "version": 1, "message_id": "phase8:Drone2:55:tx:108"}
+{"time_s": 20.80027457792312, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}
+{"time_s": 21.600248857983388, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 22.000284200999886, "agent_id": "Drone1", "event": "policy_error", "request_id": "Drone1:1", "reason_code": "task_context_changed", "correction_attempt": 0, "disposition": "refresh_without_execution"}
+{"time_s": 22.000284200999886, "agent_id": "Drone1", "event": "decision_superseded", "request_id": "Drone1:1", "task_id": "SEARCH_SECTOR_A", "previous": [1, "bidding", null], "current": [1, "assigned", "Drone1"]}
+{"time_s": 26.200295650982298, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}
+{"time_s": 27.600274048978463, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "HEALTHY", "state": "SUSPECTED"}
+{"time_s": 27.600274048978463, "agent_id": "Drone1", "event": "temporary_approach_wait", "task_id": "SEARCH_SECTOR_A", "version": 1, "reasons": ["peer_reachable_region_conflict"]}
+{"time_s": 36.00029518501833, "agent_id": "Drone1", "event": "approach_revalidated", "task_id": "SEARCH_SECTOR_A", "version": 1, "index": 0, "target": [6, 0, -3], "reasons": ["bounded_motion_segment"], "outcome": "APPROVE_WITH_MODIFICATION"}
+{"time_s": 36.00029518501833, "agent_id": "Drone1", "event": "search_authorized", "task_id": "SEARCH_SECTOR_A", "version": 1, "source": "llm", "tool": "start_search", "request_id": "Drone1:2", "authorized_at": 36.00029518501833, "start_position": [0, 0, -3]}
+{"time_s": 36.00029518501833, "agent_id": "Drone1", "event": "policy_decision_applied", "request_id": "Drone1:2", "decision": {"situation_assessment": {"mission_progress": "partial", "communication_status": "nominal", "current_risk": "low"}, "selected_tool": "start_search", "parameters": {"task_id": "SEARCH_SECTOR_A", "task_version": 1}, "outgoing_messages": [], "confidence": 0.8}, "tool_result": {"status": "search_authorized", "task_id": "SEARCH_SECTOR_A", "version": 1}, "source": "llm", "flight_phase": "AIRBORNE"}
+{"time_s": 37.4002777619753, "agent_id": "Drone1", "event": "temporary_approach_wait", "task_id": "SEARCH_SECTOR_A", "version": 1, "reasons": ["peer_reachable_region_conflict"]}
+{"time_s": 37.4002777619753, "agent_id": "Drone1", "event": "execution_guardian_intervention", "reasons": ["peer_reachable_region_conflict"]}
+{"time_s": 37.4002777619753, "agent_id": "Drone1", "event": "v2_policy_waiting_for_safe_context", "reasons": ["peer_reachable_region_conflict"]}
+{"time_s": 38.80029516899958, "agent_id": "Drone1", "event": "peer_health_changed", "peer": "Drone2", "previous": "SUSPECTED", "state": "HEALTHY"}

@@ -1,0 +1,952 @@
+[
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 9.856012184172869e-06,
+    "agent_id": "Drone1"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 1,
+    "agent_id": "Drone1",
+    "score": 10.457902030463856,
+    "components": {
+      "distance": 9.12414379544733,
+      "battery": 0.19999999999999996,
+      "workload": 0.0,
+      "communication": 0.06675164700330545,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 0.20026479702210054
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 1,
+    "owner": "Drone1",
+    "score": 10.457902030463856,
+    "event": "claim_sent",
+    "time_s": 6.000304345972836,
+    "agent_id": "Drone1"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 6.20026717701694,
+    "agent_id": "Drone1"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 12.400274974002969,
+    "agent_id": "Drone1"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 9.856012184172869e-06,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 1,
+    "agent_id": "Drone2",
+    "score": 12.435559890603786,
+    "components": {
+      "distance": 11.10180165558726,
+      "battery": 0.19999999999999996,
+      "workload": 0.0,
+      "communication": 0.06675164700330545,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 0.20026479702210054
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 6.20026717701694,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "agent_id": "Drone2",
+    "score": 10.790731480468747,
+    "components": {
+      "distance": 9.12414379544733,
+      "battery": 0.19999999999999996,
+      "workload": 0.0,
+      "communication": 0.1333175370042833,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 6.400256956985686
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "owner": "Drone2",
+    "score": 10.790731480468747,
+    "event": "claim_sent",
+    "time_s": 12.200277292984538,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 12.400274974002969,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.0,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 66.40029616997344,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "resume_index": 0,
+    "event": "execution_started",
+    "time_s": 66.40029616997344,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 0,
+    "xy_error_m": 0.39998661598656327,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 72.60027749900473,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.08333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 72.60027749900473,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 1,
+    "xy_error_m": 0.20005259098252282,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 79.40021906601032,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.16666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 79.40021906601032,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "owner": "Drone1",
+    "version": 1,
+    "lease_deadline": 81.20026717701694,
+    "completed_waypoints": 0,
+    "event": "lease_expired",
+    "time_s": 81.40029873198364,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "event": "task_announced",
+    "time_s": 81.40029873198364,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 2,
+    "xy_error_m": 0.20002378901699558,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 83.00026104098652,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.25,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 83.00026104098652,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 3,
+    "xy_error_m": 0.399990689009428,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 89.80027006898308,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.3333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 89.80027006898308,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 4,
+    "xy_error_m": 0.20003687299322337,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 93.20024596800795,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.4166666666666667,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 93.20024596800795,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 5,
+    "xy_error_m": 0.19998997100628912,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 100.20029599498957,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.5,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 100.20029599498957,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 6,
+    "xy_error_m": 0.1999971799668856,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 103.60027975100093,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.5833333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 103.60027975100093,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 7,
+    "xy_error_m": 0.3999996469938196,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 110.2002796389861,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.6666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 110.2002796389861,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 8,
+    "xy_error_m": 0.2000066059990786,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 113.8002791259787,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.75,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 113.8002791259787,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 9,
+    "xy_error_m": 0.39999984501628205,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 120.60028490697732,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.8333333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 120.60028490697732,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 10,
+    "xy_error_m": 0.2000222810311243,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 124.20028517697938,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 124.20028517697938,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "index": 11,
+    "xy_error_m": 0.20002771902363747,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 130.8002455009846,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 130.8002455009846,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_B",
+    "version": 1,
+    "source": "observed_waypoint_arrivals",
+    "event": "work_completed",
+    "time_s": 150.80025991098955,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "agent_id": "Drone2",
+    "score": 15.990929422585639,
+    "components": {
+      "distance": 9.962429422585638,
+      "battery": 0.20570000000000033,
+      "workload": 0.0,
+      "communication": 1.0,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 151.00025640596868
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "agent_id": "Drone2",
+    "score": 13.187410531638179,
+    "components": {
+      "distance": 7.158910531638177,
+      "battery": 0.20570000000000033,
+      "workload": 0.0,
+      "communication": 1.0,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 151.00025640596868
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "owner": "Drone2",
+    "score": 13.187410531638179,
+    "event": "claim_sent",
+    "time_s": 153.20026928797597,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "event": "capacity_bid_withdrawn",
+    "time_s": 155.0002748509869,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.0,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 197.6002625359688,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "resume_index": 0,
+    "event": "execution_started",
+    "time_s": 197.6002625359688,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 0,
+    "xy_error_m": 0.39999482000712305,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 202.4002593649784,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.08333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 202.4002593649784,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 1,
+    "xy_error_m": 0.3999938969500363,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 209.0002921160194,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.16666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 209.0002921160194,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 2,
+    "xy_error_m": 0.39999565604375675,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 212.40027866797755,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.25,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 212.40027866797755,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 3,
+    "xy_error_m": 0.20006306696450338,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 219.0002263310016,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.3333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 219.0002263310016,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 4,
+    "xy_error_m": 0.2000000630505383,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 222.40027764596744,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.4166666666666667,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 222.40027764596744,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 5,
+    "xy_error_m": 0.39997186098480597,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 229.0002986069885,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.5,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 229.0002986069885,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 6,
+    "xy_error_m": 0.20003243099199608,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 232.20027147000656,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.5833333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 232.20027147000656,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 7,
+    "xy_error_m": 0.19999898003879935,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 239.20029447798152,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.6666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 239.20029447798152,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 8,
+    "xy_error_m": 0.20005192497046664,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 242.60022821300663,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.75,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 242.60022821300663,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 9,
+    "xy_error_m": 0.3999894199660048,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 249.20026834402233,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.8333333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 249.20026834402233,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 10,
+    "xy_error_m": 0.20000784401781857,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 252.6002833439852,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 252.6002833439852,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "index": 11,
+    "xy_error_m": 0.3999738480197266,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 259.60031383199384,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 259.60031383199384,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_C",
+    "version": 1,
+    "source": "observed_waypoint_arrivals",
+    "event": "work_completed",
+    "time_s": 281.60022838099394,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "agent_id": "Drone2",
+    "score": 23.778983018425937,
+    "components": {
+      "distance": 17.722583022978945,
+      "battery": 0.21127999908939832,
+      "workload": 0.0,
+      "communication": 1.0,
+      "mismatch": 0.0
+    },
+    "event": "bid_computed",
+    "time_s": 281.8002175859874
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "owner": "Drone2",
+    "score": 23.778983018425937,
+    "event": "claim_sent",
+    "time_s": 283.2002597679966,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_D",
+    "version": 1,
+    "event": "task_announced",
+    "time_s": 283.40025285899173,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.0,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 328.20023636199767,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "resume_index": 0,
+    "event": "execution_started",
+    "time_s": 328.20023636199767,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 0,
+    "xy_error_m": 0.301043702265857,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 348.6002865170012,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.08333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 348.6002865170012,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 1,
+    "xy_error_m": 0.2999946130439639,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 355.20029123697896,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.16666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 355.20029123697896,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 2,
+    "xy_error_m": 0.20001191401388496,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 358.8002872639918,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.25,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 358.8002872639918,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 3,
+    "xy_error_m": 0.20000332297058776,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 365.40027488500345,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.3333333333333333,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 365.40027488500345,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 4,
+    "xy_error_m": 0.30001493700547144,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 369.0002662590123,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.4166666666666667,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 369.0002662590123,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 5,
+    "xy_error_m": 0.30003115301951766,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 375.6002663800027,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.5,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 375.6002663800027,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 6,
+    "xy_error_m": 0.20003086904762313,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 379.2002245669719,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.5833333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 379.2002245669719,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 7,
+    "xy_error_m": 0.20002237398875877,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 385.80025670601754,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.6666666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 385.80025670601754,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 8,
+    "xy_error_m": 0.29998636996606365,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 389.40029925102135,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.75,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 389.40029925102135,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 9,
+    "xy_error_m": 0.30000229098368436,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 396.2002777350135,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.8333333333333334,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 396.2002777350135,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 10,
+    "xy_error_m": 0.39998745400225744,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 399.400281995011,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 399.400281995011,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "index": 11,
+    "xy_error_m": 0.1999991500051692,
+    "z_error_m": 0.0,
+    "event": "waypoint_arrived",
+    "time_s": 406.6002722689882,
+    "agent_id": "Drone2"
+  },
+  {
+    "task_id": "SEARCH_SECTOR_A",
+    "version": 2,
+    "progress": 0.9166666666666666,
+    "source": "observed_motion",
+    "event": "progress_reported",
+    "time_s": 406.6002722689882,
+    "agent_id": "Drone2"
+  }
+]
